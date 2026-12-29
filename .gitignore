@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# design exports (local reference only)
+/stitch_bumble_nook_kids_books/
