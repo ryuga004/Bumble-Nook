@@ -1,0 +1,30 @@
+{
+  "Metadata": {
+    "title": "Bumble Nook",
+    "description": "Libros infantiles para colorear, aprender y jugar."
+  },
+  "Nav": {
+    "home": "Inicio",
+    "books": "Libros",
+    "about": "Acerca de"
+  },
+  "Home": {
+    "title": "Bumble Nook",
+    "placeholder": "Página de inicio provisional. El diseño llegará pronto."
+  },
+  "Books": {
+    "title": "Libros",
+    "placeholder": "Lista de libros provisional. Aquí aparecerán los libros publicados."
+  },
+  "Book": {
+    "placeholder": "Página provisional del libro «{slug}»."
+  },
+  "About": {
+    "title": "Acerca de",
+    "placeholder": "Página «Acerca de» provisional."
+  },
+  "NotFound": {
+    "title": "Página no encontrada",
+    "back": "Volver al inicio"
+  }
+}

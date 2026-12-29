@@ -1,0 +1,16 @@
+@import "tailwindcss" source(none);
+
+@source "../app/(public)";
+@source "../app/global-not-found.tsx";
+@source "../components/public";
+
+@theme {
+  --color-ink: #22304a;
+  --color-cream: #fffbf0;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: system-ui, sans-serif;
+}

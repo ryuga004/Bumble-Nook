@@ -1,0 +1,30 @@
+{
+  "Metadata": {
+    "title": "Bumble Nook",
+    "description": "Children's books for colouring, learning and play."
+  },
+  "Nav": {
+    "home": "Home",
+    "books": "Books",
+    "about": "About"
+  },
+  "Home": {
+    "title": "Bumble Nook",
+    "placeholder": "Home page placeholder. The design comes next."
+  },
+  "Books": {
+    "title": "Books",
+    "placeholder": "Book list placeholder. Published listings will appear here."
+  },
+  "Book": {
+    "placeholder": "Book detail placeholder for “{slug}”."
+  },
+  "About": {
+    "title": "About",
+    "placeholder": "About page placeholder."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "back": "Back to home"
+  }
+}
