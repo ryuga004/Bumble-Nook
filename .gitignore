@@ -43,3 +43,12 @@ next-env.d.ts
 
 # design exports (local reference only)
 /stitch_bumble_nook_kids_books/
+
+# local development only (not needed in production)
+/CLAUDE.md
+/AGENTS.md
+/docker-compose.yml
+/components.json
+/scripts/seed.ts
+/scripts/generate-icons.ts
+/public/images/books/

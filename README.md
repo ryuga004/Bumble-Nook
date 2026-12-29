@@ -9,6 +9,8 @@ Children's book catalogue with an admin at `/admin`. Next.js 16, PostgreSQL + Dr
 
 ## Run locally
 
+These files are local-only and not in git: `docker-compose.yml`, `scripts/seed.ts`, `scripts/generate-icons.ts`, `public/images/books/`, `components.json`, `CLAUDE.md`, `AGENTS.md`. Keep them on your machine to run the steps below.
+
 ```bash
 npm install
 cp .env.example .env
