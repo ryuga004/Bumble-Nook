@@ -5,12 +5,6 @@ function required(name: string): string {
 }
 
 export const config = {
-  get siteUrl() {
-    return required("SITE_URL").replace(/\/$/, "");
-  },
-  get publicHost() {
-    return required("PUBLIC_HOST").toLowerCase();
-  },
   get siteOrigin() {
     return new URL(required("SITE_URL")).origin;
   },
