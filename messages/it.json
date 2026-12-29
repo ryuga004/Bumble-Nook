@@ -1,0 +1,107 @@
+{
+  "Metadata": {
+    "title": "Bumble Nook",
+    "description": "Libri da colorare, per imparare e giocare, a misura di piccole mani."
+  },
+  "Nav": {
+    "home": "Home",
+    "books": "Libri",
+    "about": "Chi siamo",
+    "main": "Navigazione principale",
+    "logo": "Home di Bumble Nook",
+    "skip": "Vai al contenuto"
+  },
+  "Footer": {
+    "tagline": "Libri da colorare, per imparare e giocare, a misura di piccole mani.",
+    "navigation": "Navigazione a piè di pagina",
+    "language": "Lingua",
+    "copyright": "© {year} Bumble Nook"
+  },
+  "Home": {
+    "metaTitle": "Bumble Nook · Un angolino accogliente per bimbi curiosi",
+    "metaDescription": "Libri da colorare, per imparare e giocare, a misura di piccole mani.",
+    "title": "Un angolino accogliente per bimbi curiosi",
+    "subtitle": "Libri da colorare, per imparare e giocare, a misura di piccole mani",
+    "cta": "Scopri i libri",
+    "browse": "Esplora per tipo",
+    "newBooks": "Novità",
+    "allBooks": "Tutti i libri",
+    "sampleBadge": "Gratis da stampare",
+    "sampleTitle": "Prova prima di comprare",
+    "sampleText": "Stampa a casa le pagine di prova di {title} e scopri se piacciono al tuo bimbo prima di comprare."
+  },
+  "Categories": {
+    "coloring": "Tratti marcati per piccoli pastelli",
+    "learning": "Lettere, numeri e tratteggi",
+    "games": "Labirinti, abbinamenti e rompicapi"
+  },
+  "Age": {
+    "years": "{range} anni",
+    "months": "{range} mesi"
+  },
+  "Books": {
+    "title": "I nostri libri",
+    "intro": "Divertimento senza schermi per i più piccoli. Apri un libro per sbirciare le pagine interne.",
+    "all": "Tutti",
+    "filterLabel": "Filtra i libri per categoria",
+    "emptyTitle": "Qui non ci sono ancora libri",
+    "reset": "Vedi tutti i libri",
+    "loading": "Caricamento dei libri…",
+    "loadMore": "Carica altri",
+    "error": "Non siamo riusciti a caricare i libri.",
+    "retry": "Riprova",
+    "count": "{count, plural, one {# libro} many {# di libri} other {# libri}}"
+  },
+  "Book": {
+    "breadcrumb": "Percorso di navigazione",
+    "back": "Tutti i libri",
+    "buy": "Acquista su {label}",
+    "sample": "Scarica l'anteprima gratis",
+    "opensOne": "Apre {label} in una nuova scheda",
+    "opensMany": "I link ai negozi si aprono in una nuova scheda",
+    "flip": "Sfoglia le pagine",
+    "related": "Altri libri come questo",
+    "clickToZoom": "Clicca per ingrandire",
+    "tapToZoom": "Tocca per ingrandire",
+    "openViewer": "Ingrandisci {title}",
+    "showImage": "Mostra immagine {number}",
+    "more": "+{count} altre"
+  },
+  "Viewer": {
+    "label": "Immagini di {title}",
+    "counter": "{current} di {total}",
+    "zoom": "Zoom",
+    "close": "Chiudi",
+    "previous": "Immagine precedente",
+    "next": "Immagine successiva",
+    "alt": "{title}, immagine {current}",
+    "hintDesktop": "Fai doppio clic per ingrandire. Usa le frecce per sfogliare le pagine.",
+    "hintTouch": "Tocca due volte o pizzica per ingrandire. Scorri per la pagina successiva."
+  },
+  "Video": {
+    "play": "Riproduci il video sfogliabile di {title}",
+    "label": "Video sfogliabile di {title}",
+    "close": "Chiudi"
+  },
+  "About": {
+    "metaTitle": "Chi siamo",
+    "metaDescription": "Scopri Bumble Nook: libri di attività sereni e gioiosi per bambini in età prescolare.",
+    "title": "La storia di Bumble Nook",
+    "story": "Bumble Nook è nato attorno al tavolo di cucina da un desiderio semplice: libri di attività rilassanti, ariosi e davvero gioiosi per i bambini in età prescolare. Disegniamo tratti spessi e simpatici su pagine stampate su un solo lato, così le piccole mani possono colorare, ripassare ed esplorare con i loro tempi, senza confusione.",
+    "makeTitle": "Cosa creiamo",
+    "coloringTitle": "Libri da colorare",
+    "coloringText": "Forme grandi e accoglienti con temi delicati, come gli animali del bosco e gli amici del mare.",
+    "learningTitle": "Libri per imparare",
+    "learningText": "Lettere da ripassare giocando, conteggio e primi esercizi con le forbici, pensati per i bimbi dai 2 ai 5 anni.",
+    "gamesTitle": "Libri di giochi",
+    "gamesText": "Labirinti facili, trova le differenze e giochi di abbinamento per pomeriggi tranquilli.",
+    "contactTitle": "Contattaci",
+    "contactText": "Domande sulle fasce d'età, le pagine di prova da stampare o gli ordini all'ingrosso per la tua scuola dell'infanzia? Scrivici quando vuoi.",
+    "cta": "Scopri i libri"
+  },
+  "NotFound": {
+    "title": "Non troviamo questa pagina",
+    "text": "La nostra piccola ape ha cercato ovunque, ma la pagina è volata via. Torniamo alla libreria.",
+    "cta": "Scopri i libri"
+  }
+}

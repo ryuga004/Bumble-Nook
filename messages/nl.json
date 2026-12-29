@@ -1,0 +1,107 @@
+{
+  "Metadata": {
+    "title": "Bumble Nook",
+    "description": "Kleur-, leer- en spelletjesboeken voor kleine handjes."
+  },
+  "Nav": {
+    "home": "Home",
+    "books": "Boeken",
+    "about": "Over ons",
+    "main": "Hoofdnavigatie",
+    "logo": "Bumble Nook home",
+    "skip": "Naar de inhoud"
+  },
+  "Footer": {
+    "tagline": "Kleur-, leer- en spelletjesboeken voor kleine handjes.",
+    "navigation": "Navigatie in de voettekst",
+    "language": "Taal",
+    "copyright": "© {year} Bumble Nook"
+  },
+  "Home": {
+    "metaTitle": "Bumble Nook · Een knus hoekje voor nieuwsgierige kinderen",
+    "metaDescription": "Kleur-, leer- en spelletjesboeken voor kleine handjes.",
+    "title": "Een knus hoekje voor nieuwsgierige kinderen",
+    "subtitle": "Kleur-, leer- en spelletjesboeken voor kleine handjes",
+    "cta": "Bekijk onze boeken",
+    "browse": "Kies een soort",
+    "newBooks": "Nieuwe boeken",
+    "allBooks": "Alle boeken",
+    "sampleBadge": "Gratis printen",
+    "sampleTitle": "Eerst proberen, dan kopen",
+    "sampleText": "Print thuis voorbeeldpagina's uit {title} en kijk hoe je kind ervan geniet voordat je het boek koopt."
+  },
+  "Categories": {
+    "coloring": "Dikke lijnen voor kleine krijtjes",
+    "learning": "Letters, cijfers en overtrekken",
+    "games": "Doolhoven, zoekparen en puzzels"
+  },
+  "Age": {
+    "years": "{range} jaar",
+    "months": "{range} maanden"
+  },
+  "Books": {
+    "title": "Onze boeken",
+    "intro": "Schermvrij plezier voor de allerkleinsten. Open een boek om binnenin te kijken.",
+    "all": "Alle",
+    "filterLabel": "Boeken filteren op categorie",
+    "emptyTitle": "Hier staan nog geen boeken",
+    "reset": "Alle boeken bekijken",
+    "loading": "Boeken laden…",
+    "loadMore": "Meer laden",
+    "error": "We konden de boeken niet laden.",
+    "retry": "Opnieuw proberen",
+    "count": "{count, plural, one {# boek} other {# boeken}}"
+  },
+  "Book": {
+    "breadcrumb": "Kruimelpad",
+    "back": "Alle boeken",
+    "buy": "Koop bij {label}",
+    "sample": "Download gratis voorbeeld",
+    "opensOne": "Opent {label} in een nieuw tabblad",
+    "opensMany": "Winkellinks openen in een nieuw tabblad",
+    "flip": "Blader door de pagina's",
+    "related": "Meer boeken zoals dit",
+    "clickToZoom": "Klik om te zoomen",
+    "tapToZoom": "Tik om te zoomen",
+    "openViewer": "Inzoomen op {title}",
+    "showImage": "Toon afbeelding {number}",
+    "more": "+{count} meer"
+  },
+  "Viewer": {
+    "label": "Afbeeldingen van {title}",
+    "counter": "{current} van {total}",
+    "zoom": "Zoomen",
+    "close": "Sluiten",
+    "previous": "Vorige afbeelding",
+    "next": "Volgende afbeelding",
+    "alt": "{title}, afbeelding {current}",
+    "hintDesktop": "Dubbelklik om te zoomen. Blader met de pijltjes.",
+    "hintTouch": "Dubbeltik of knijp om te zoomen. Veeg voor de volgende pagina."
+  },
+  "Video": {
+    "play": "Bladervideo van {title} afspelen",
+    "label": "Bladervideo van {title}",
+    "close": "Sluiten"
+  },
+  "About": {
+    "metaTitle": "Over ons",
+    "metaDescription": "Maak kennis met Bumble Nook: rustige, vrolijke doeboeken voor peuters en kleuters.",
+    "title": "Over Bumble Nook",
+    "story": "Bumble Nook begon aan de keukentafel met een eenvoudige wens: doeboeken die rustig, ruim en echt vrolijk aanvoelen voor peuters en kleuters. We tekenen dikke, vriendelijke lijnen op enkelzijdige pagina's, zodat kleine handjes in hun eigen tempo kunnen kleuren, overtrekken en ontdekken, zonder drukke rommel.",
+    "makeTitle": "Wat we maken",
+    "coloringTitle": "Kleurboeken",
+    "coloringText": "Grote, uitnodigende vormen met zachte thema's zoals bosdieren en zeevriendjes.",
+    "learningTitle": "Leerboeken",
+    "learningText": "Speels letters overtrekken, tellen en eerste knipoefeningen voor 2 tot 5 jaar.",
+    "gamesTitle": "Spelletjesboeken",
+    "gamesText": "Makkelijke doolhoven, zoek de verschillen en zoekparen voor rustige middagen.",
+    "contactTitle": "Neem contact op",
+    "contactText": "Vragen over leeftijden, printbare voorbeelden of groothandelsbestellingen voor je peuterschool? Stuur ons gerust een berichtje.",
+    "cta": "Bekijk onze boeken"
+  },
+  "NotFound": {
+    "title": "We konden die pagina niet vinden",
+    "text": "Ons bijtje heeft overal gezocht, maar die pagina is weggevlogen. Laten we teruggaan naar de boekenplank.",
+    "cta": "Bekijk onze boeken"
+  }
+}

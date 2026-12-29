@@ -1,0 +1,107 @@
+{
+  "Metadata": {
+    "title": "Bumble Nook",
+    "description": "Livres de coloriage, d'apprentissage et de jeux pour les petites mains."
+  },
+  "Nav": {
+    "home": "Accueil",
+    "books": "Livres",
+    "about": "À propos",
+    "main": "Navigation principale",
+    "logo": "Accueil Bumble Nook",
+    "skip": "Aller au contenu"
+  },
+  "Footer": {
+    "tagline": "Livres de coloriage, d'apprentissage et de jeux pour les petites mains.",
+    "navigation": "Navigation du pied de page",
+    "language": "Langue",
+    "copyright": "© {year} Bumble Nook"
+  },
+  "Home": {
+    "metaTitle": "Bumble Nook · Un petit coin douillet pour les enfants curieux",
+    "metaDescription": "Livres de coloriage, d'apprentissage et de jeux pour les petites mains.",
+    "title": "Un petit coin douillet pour les enfants curieux",
+    "subtitle": "Livres de coloriage, d'apprentissage et de jeux pour les petites mains",
+    "cta": "Voir nos livres",
+    "browse": "Explorer par type",
+    "newBooks": "Nouveautés",
+    "allBooks": "Tous les livres",
+    "sampleBadge": "Gratuit à imprimer",
+    "sampleTitle": "Essayez avant d'acheter",
+    "sampleText": "Imprimez chez vous des pages d'essai de {title} et voyez si votre enfant les aime avant d'acheter."
+  },
+  "Categories": {
+    "coloring": "De gros traits pour les petits crayons",
+    "learning": "Lettres, chiffres et graphisme",
+    "games": "Labyrinthes, associations et puzzles"
+  },
+  "Age": {
+    "years": "{range} ans",
+    "months": "{range} mois"
+  },
+  "Books": {
+    "title": "Nos livres",
+    "intro": "Du plaisir sans écran pour les tout-petits. Ouvrez un livre pour découvrir ses pages intérieures.",
+    "all": "Tous",
+    "filterLabel": "Filtrer les livres par catégorie",
+    "emptyTitle": "Pas encore de livres ici",
+    "reset": "Voir tous les livres",
+    "loading": "Chargement des livres…",
+    "loadMore": "Voir plus",
+    "error": "Impossible de charger les livres.",
+    "retry": "Réessayer",
+    "count": "{count, plural, one {# livre} many {# de livres} other {# livres}}"
+  },
+  "Book": {
+    "breadcrumb": "Fil d'Ariane",
+    "back": "Tous les livres",
+    "buy": "Acheter sur {label}",
+    "sample": "Extrait gratuit à télécharger",
+    "opensOne": "Ouvre {label} dans un nouvel onglet",
+    "opensMany": "Les liens vers les boutiques s'ouvrent dans un nouvel onglet",
+    "flip": "Feuilleter les pages",
+    "related": "D'autres livres dans le même esprit",
+    "clickToZoom": "Cliquez pour zoomer",
+    "tapToZoom": "Touchez pour zoomer",
+    "openViewer": "Zoomer sur {title}",
+    "showImage": "Afficher l'image {number}",
+    "more": "+{count} autres"
+  },
+  "Viewer": {
+    "label": "Images de {title}",
+    "counter": "{current} sur {total}",
+    "zoom": "Zoom",
+    "close": "Fermer",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "alt": "{title}, image {current}",
+    "hintDesktop": "Double-cliquez pour zoomer. Utilisez les flèches pour parcourir les pages.",
+    "hintTouch": "Touchez deux fois ou pincez pour zoomer. Balayez pour la page suivante."
+  },
+  "Video": {
+    "play": "Lire la vidéo pour feuilleter {title}",
+    "label": "Vidéo pour feuilleter {title}",
+    "close": "Fermer"
+  },
+  "About": {
+    "metaTitle": "À propos",
+    "metaDescription": "Découvrez Bumble Nook : des livres d'activités doux et joyeux pour les enfants d'âge préscolaire.",
+    "title": "À propos de Bumble Nook",
+    "story": "Bumble Nook est né autour d'une table de cuisine avec un souhait tout simple : des livres d'activités apaisants, aérés et vraiment joyeux pour les enfants d'âge préscolaire. Nous dessinons des traits épais et sympathiques sur des pages imprimées d'un seul côté, pour que les petites mains puissent colorier, tracer et explorer à leur rythme, sans surcharge.",
+    "makeTitle": "Ce que nous créons",
+    "coloringTitle": "Livres de coloriage",
+    "coloringText": "De grandes formes accueillantes et des thèmes tout doux, comme les animaux de la forêt et les amis de l'océan.",
+    "learningTitle": "Livres d'apprentissage",
+    "learningText": "Tracé de lettres ludique, comptage et premiers découpages, pensés pour les 2 à 5 ans.",
+    "gamesTitle": "Livres de jeux",
+    "gamesText": "Labyrinthes faciles, jeux des différences et associations pour des après-midi au calme.",
+    "contactTitle": "Contactez-nous",
+    "contactText": "Une question sur les tranches d'âge, les extraits à imprimer ou les commandes en gros pour votre école maternelle ? Écrivez-nous quand vous voulez.",
+    "cta": "Voir nos livres"
+  },
+  "NotFound": {
+    "title": "Page introuvable",
+    "text": "Notre petite abeille a cherché partout, mais cette page s'est envolée. Retournons à la bibliothèque.",
+    "cta": "Voir nos livres"
+  }
+}

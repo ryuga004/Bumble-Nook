@@ -1,0 +1,107 @@
+{
+  "Metadata": {
+    "title": "Bumble Nook",
+    "description": "小さな手のための、ぬりえ・学び・あそびの本。"
+  },
+  "Nav": {
+    "home": "ホーム",
+    "books": "本",
+    "about": "私たちについて",
+    "main": "メインナビゲーション",
+    "logo": "Bumble Nook ホーム",
+    "skip": "本文へスキップ"
+  },
+  "Footer": {
+    "tagline": "小さな手のための、ぬりえ・学び・あそびの本。",
+    "navigation": "フッターナビゲーション",
+    "language": "言語",
+    "copyright": "© {year} Bumble Nook"
+  },
+  "Home": {
+    "metaTitle": "Bumble Nook · 好奇心いっぱいの子どもたちの、ほっとする居場所",
+    "metaDescription": "小さな手のための、ぬりえ・学び・あそびの本。",
+    "title": "好奇心いっぱいの子どもたちの、ほっとする居場所",
+    "subtitle": "小さな手のための、ぬりえ・学び・あそびの本",
+    "cta": "本を見る",
+    "browse": "種類から探す",
+    "newBooks": "新しい本",
+    "allBooks": "すべての本",
+    "sampleBadge": "無料プリント",
+    "sampleTitle": "買う前にお試し",
+    "sampleText": "『{title}』のサンプルページをおうちで印刷して、ご購入の前にお子さまの反応を確かめてみてください。"
+  },
+  "Categories": {
+    "coloring": "小さなクレヨンにぴったりの太い線",
+    "learning": "アルファベット、数、なぞり書き",
+    "games": "めいろ、絵合わせ、パズル"
+  },
+  "Age": {
+    "years": "対象年齢 {range}歳",
+    "months": "対象月齢 {range}か月"
+  },
+  "Books": {
+    "title": "私たちの本",
+    "intro": "小さなお子さまのための、画面なしで楽しむ時間。本を開くと中のページをご覧いただけます。",
+    "all": "すべて",
+    "filterLabel": "カテゴリーで本を絞り込む",
+    "emptyTitle": "ここにはまだ本がありません",
+    "reset": "すべての本を見る",
+    "loading": "本を読み込んでいます…",
+    "loadMore": "もっと見る",
+    "error": "本を読み込めませんでした。",
+    "retry": "もう一度試す",
+    "count": "{count, plural, other {#冊}}"
+  },
+  "Book": {
+    "breadcrumb": "パンくずリスト",
+    "back": "すべての本",
+    "buy": "{label}で購入",
+    "sample": "無料サンプルをダウンロード",
+    "opensOne": "{label}が新しいタブで開きます",
+    "opensMany": "ストアのリンクは新しいタブで開きます",
+    "flip": "ページをめくって見る",
+    "related": "こちらの本もおすすめ",
+    "clickToZoom": "クリックで拡大",
+    "tapToZoom": "タップで拡大",
+    "openViewer": "『{title}』を拡大表示",
+    "showImage": "画像{number}を表示",
+    "more": "ほか{count}件"
+  },
+  "Viewer": {
+    "label": "『{title}』の画像",
+    "counter": "{current} / {total}",
+    "zoom": "拡大",
+    "close": "閉じる",
+    "previous": "前の画像",
+    "next": "次の画像",
+    "alt": "{title}、画像{current}",
+    "hintDesktop": "ダブルクリックで拡大。矢印でページを移動できます。",
+    "hintTouch": "ダブルタップかピンチで拡大。スワイプで次のページへ。"
+  },
+  "Video": {
+    "play": "『{title}』のページめくり動画を再生",
+    "label": "『{title}』のページめくり動画",
+    "close": "閉じる"
+  },
+  "About": {
+    "metaTitle": "私たちについて",
+    "metaDescription": "Bumble Nookのご紹介：未就学児のための、穏やかで楽しいアクティビティブック。",
+    "title": "Bumble Nookについて",
+    "story": "Bumble Nookは、ある家の食卓で、ささやかな願いから始まりました。未就学のお子さまが、落ち着いて、ゆったりと、心から楽しめるアクティビティブックを作りたい。片面印刷のページに太くやさしい線を描いているので、ごちゃごちゃした飾りに気を取られることなく、小さな手で自分のペースのまま、ぬったり、なぞったり、探検したりできます。",
+    "makeTitle": "私たちが作る本",
+    "coloringTitle": "ぬりえの本",
+    "coloringText": "森の動物や海のなかまなど、やさしいテーマの大きくて親しみやすい形がいっぱいです。",
+    "learningTitle": "学びの本",
+    "learningText": "2〜5歳向けの、楽しい文字なぞり、数かぞえ、はじめてのはさみ練習。",
+    "gamesTitle": "あそびの本",
+    "gamesText": "静かな午後にぴったりの、かんたんなめいろ、まちがい探し、絵合わせ。",
+    "contactTitle": "お問い合わせ",
+    "contactText": "対象年齢、印刷できるサンプル、園向けのまとめ買いなど、気になることはいつでもお気軽にご連絡ください。",
+    "cta": "本を見る"
+  },
+  "NotFound": {
+    "title": "ページが見つかりませんでした",
+    "text": "小さなハチがあちこち探しましたが、そのページは飛んでいってしまったようです。本棚に戻りましょう。",
+    "cta": "本を見る"
+  }
+}

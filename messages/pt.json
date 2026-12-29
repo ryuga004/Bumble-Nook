@@ -1,0 +1,107 @@
+{
+  "Metadata": {
+    "title": "Bumble Nook",
+    "description": "Livros para colorir, aprender e brincar, feitos para mãos pequeninas."
+  },
+  "Nav": {
+    "home": "Início",
+    "books": "Livros",
+    "about": "Sobre nós",
+    "main": "Navegação principal",
+    "logo": "Página inicial da Bumble Nook",
+    "skip": "Ir para o conteúdo"
+  },
+  "Footer": {
+    "tagline": "Livros para colorir, aprender e brincar, feitos para mãos pequeninas.",
+    "navigation": "Navegação do rodapé",
+    "language": "Idioma",
+    "copyright": "© {year} Bumble Nook"
+  },
+  "Home": {
+    "metaTitle": "Bumble Nook · Um cantinho acolhedor para crianças curiosas",
+    "metaDescription": "Livros para colorir, aprender e brincar, feitos para mãos pequeninas.",
+    "title": "Um cantinho acolhedor para crianças curiosas",
+    "subtitle": "Livros para colorir, aprender e brincar, feitos para mãos pequeninas",
+    "cta": "Ver os livros",
+    "browse": "Explorar por tipo",
+    "newBooks": "Novidades",
+    "allBooks": "Todos os livros",
+    "sampleBadge": "Grátis para imprimir",
+    "sampleTitle": "Experimente antes de comprar",
+    "sampleText": "Imprima em casa páginas de amostra de {title} e veja se a criança gosta antes de comprar."
+  },
+  "Categories": {
+    "coloring": "Traços grossos para pequenos lápis de cera",
+    "learning": "Letras, números e tracejados",
+    "games": "Labirintos, correspondências e quebra-cabeças"
+  },
+  "Age": {
+    "years": "{range} anos",
+    "months": "{range} meses"
+  },
+  "Books": {
+    "title": "Os nossos livros",
+    "intro": "Diversão sem telas para os pequenos. Abra um livro para espiar as páginas por dentro.",
+    "all": "Todos",
+    "filterLabel": "Filtrar livros por categoria",
+    "emptyTitle": "Ainda não há livros aqui",
+    "reset": "Ver todos os livros",
+    "loading": "Carregando livros…",
+    "loadMore": "Carregar mais",
+    "error": "Não foi possível carregar os livros.",
+    "retry": "Tentar de novo",
+    "count": "{count, plural, one {# livro} many {# de livros} other {# livros}}"
+  },
+  "Book": {
+    "breadcrumb": "Trilha de navegação",
+    "back": "Todos os livros",
+    "buy": "Comprar na {label}",
+    "sample": "Baixar amostra grátis",
+    "opensOne": "Abre {label} em uma nova aba",
+    "opensMany": "Os links das lojas abrem em uma nova aba",
+    "flip": "Folhear as páginas",
+    "related": "Mais livros como este",
+    "clickToZoom": "Clique para ampliar",
+    "tapToZoom": "Toque para ampliar",
+    "openViewer": "Ampliar {title}",
+    "showImage": "Mostrar imagem {number}",
+    "more": "Mais {count}"
+  },
+  "Viewer": {
+    "label": "Imagens de {title}",
+    "counter": "{current} de {total}",
+    "zoom": "Zoom",
+    "close": "Fechar",
+    "previous": "Imagem anterior",
+    "next": "Próxima imagem",
+    "alt": "{title}, imagem {current}",
+    "hintDesktop": "Clique duas vezes para ampliar. Use as setas para navegar pelas páginas.",
+    "hintTouch": "Toque duas vezes ou faça o gesto de pinça para ampliar. Deslize para a próxima página."
+  },
+  "Video": {
+    "play": "Reproduzir o vídeo folheando {title}",
+    "label": "Vídeo folheando {title}",
+    "close": "Fechar"
+  },
+  "About": {
+    "metaTitle": "Sobre nós",
+    "metaDescription": "Conheça a Bumble Nook: livros de atividades tranquilos e alegres para crianças em idade pré-escolar.",
+    "title": "Sobre a Bumble Nook",
+    "story": "A Bumble Nook nasceu na mesa da cozinha com um desejo simples: livros de atividades tranquilos, espaçosos e verdadeiramente alegres para crianças em idade pré-escolar. Desenhamos traços grossos e simpáticos em páginas impressas de um só lado, para que mãos pequeninas possam colorir, tracejar e explorar no próprio ritmo, sem excesso de informação.",
+    "makeTitle": "O que fazemos",
+    "coloringTitle": "Livros para colorir",
+    "coloringText": "Formas grandes e convidativas com temas delicados, como animais da floresta e amiguinhos do mar.",
+    "learningTitle": "Livros para aprender",
+    "learningText": "Letras para tracejar brincando, contagem e primeiros recortes com tesoura, pensados para crianças de 2 a 5 anos.",
+    "gamesTitle": "Livros de jogos",
+    "gamesText": "Labirintos fáceis, jogo das diferenças e de correspondência para tardes tranquilas.",
+    "contactTitle": "Fale conosco",
+    "contactText": "Dúvidas sobre faixas etárias, amostras para imprimir ou pedidos no atacado para a sua pré-escola? Escreva para nós quando quiser.",
+    "cta": "Ver os livros"
+  },
+  "NotFound": {
+    "title": "Não encontramos essa página",
+    "text": "Nossa abelhinha procurou por toda parte, mas a página voou para longe. Vamos voltar para a estante.",
+    "cta": "Ver os livros"
+  }
+}

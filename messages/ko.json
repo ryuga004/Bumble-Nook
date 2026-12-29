@@ -1,0 +1,107 @@
+{
+  "Metadata": {
+    "title": "Bumble Nook",
+    "description": "작은 손을 위한 색칠·학습·놀이 책."
+  },
+  "Nav": {
+    "home": "홈",
+    "books": "도서",
+    "about": "소개",
+    "main": "주 메뉴",
+    "logo": "Bumble Nook 홈",
+    "skip": "본문 바로가기"
+  },
+  "Footer": {
+    "tagline": "작은 손을 위한 색칠·학습·놀이 책.",
+    "navigation": "하단 메뉴",
+    "language": "언어",
+    "copyright": "© {year} Bumble Nook"
+  },
+  "Home": {
+    "metaTitle": "Bumble Nook · 호기심 많은 아이들의 포근한 보금자리",
+    "metaDescription": "작은 손을 위한 색칠·학습·놀이 책.",
+    "title": "호기심 많은 아이들의 포근한 보금자리",
+    "subtitle": "작은 손을 위한 색칠·학습·놀이 책",
+    "cta": "도서 보기",
+    "browse": "종류별로 보기",
+    "newBooks": "새로 나온 책",
+    "allBooks": "전체 도서",
+    "sampleBadge": "무료 인쇄",
+    "sampleTitle": "구매 전에 체험해 보세요",
+    "sampleText": "『{title}』 샘플 페이지를 집에서 인쇄해, 구매 전에 아이가 얼마나 좋아하는지 확인해 보세요."
+  },
+  "Categories": {
+    "coloring": "작은 크레용을 위한 굵은 선",
+    "learning": "글자, 숫자, 따라 쓰기",
+    "games": "미로, 짝 맞추기, 퍼즐"
+  },
+  "Age": {
+    "years": "{range}세",
+    "months": "{range}개월"
+  },
+  "Books": {
+    "title": "우리의 책",
+    "intro": "아이들을 위한 화면 없는 즐거움. 책을 열어 속 페이지를 살펴보세요.",
+    "all": "전체",
+    "filterLabel": "카테고리별 도서 필터",
+    "emptyTitle": "아직 등록된 책이 없어요",
+    "reset": "전체 도서 보기",
+    "loading": "책을 불러오는 중…",
+    "loadMore": "더 보기",
+    "error": "책을 불러오지 못했어요.",
+    "retry": "다시 시도",
+    "count": "{count, plural, other {#권}}"
+  },
+  "Book": {
+    "breadcrumb": "탐색 경로",
+    "back": "전체 도서",
+    "buy": "{label}에서 구매",
+    "sample": "무료 샘플 다운로드",
+    "opensOne": "새 탭에서 {label} 열기",
+    "opensMany": "스토어 링크는 새 탭에서 열려요",
+    "flip": "책장 넘겨 보기",
+    "related": "비슷한 책 더 보기",
+    "clickToZoom": "클릭하여 확대",
+    "tapToZoom": "탭하여 확대",
+    "openViewer": "『{title}』 확대해서 보기",
+    "showImage": "{number}번 이미지 보기",
+    "more": "+{count}개 더"
+  },
+  "Viewer": {
+    "label": "『{title}』 이미지",
+    "counter": "{current} / {total}",
+    "zoom": "확대",
+    "close": "닫기",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "alt": "{title}, 이미지 {current}",
+    "hintDesktop": "두 번 클릭하면 확대돼요. 화살표로 페이지를 넘겨 보세요.",
+    "hintTouch": "두 번 탭하거나 두 손가락으로 확대하세요. 밀면 다음 페이지로 넘어가요."
+  },
+  "Video": {
+    "play": "『{title}』 책장 넘김 영상 재생",
+    "label": "『{title}』 책장 넘김 영상",
+    "close": "닫기"
+  },
+  "About": {
+    "metaTitle": "소개",
+    "metaDescription": "Bumble Nook을 만나 보세요. 미취학 아동을 위한 차분하고 즐거운 액티비티 북입니다.",
+    "title": "Bumble Nook 소개",
+    "story": "Bumble Nook은 부엌 식탁에서 소박한 바람 하나로 시작했어요. 미취학 아이들이 차분하고 여유롭게, 진심으로 즐길 수 있는 액티비티 북을 만들자는 바람이었죠. 단면 인쇄 페이지에 굵고 다정한 선을 그려, 복잡한 요소 없이 작은 손이 자기 속도대로 색칠하고, 따라 그리고, 탐색할 수 있어요.",
+    "makeTitle": "우리가 만드는 책",
+    "coloringTitle": "색칠 책",
+    "coloringText": "숲속 동물, 바다 친구들처럼 포근한 주제를 큼직하고 친근한 모양으로 담았어요.",
+    "learningTitle": "학습 책",
+    "learningText": "2~5세를 위한 재미있는 글자 따라 쓰기, 수 세기, 첫 가위질 연습.",
+    "gamesTitle": "놀이 책",
+    "gamesText": "조용한 오후에 즐기기 좋은 쉬운 미로, 다른 그림 찾기, 짝 맞추기 놀이.",
+    "contactTitle": "문의하기",
+    "contactText": "권장 연령, 인쇄용 샘플, 유치원 대량 주문 등 궁금한 점이 있으면 언제든 메시지를 보내 주세요.",
+    "cta": "도서 보기"
+  },
+  "NotFound": {
+    "title": "페이지를 찾을 수 없어요",
+    "text": "꼬마 꿀벌이 구석구석 찾아봤지만, 그 페이지는 날아가 버렸어요. 책장으로 돌아가요.",
+    "cta": "도서 보기"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "Metadata": {
+    "title": "Bumble Nook",
+    "description": "Libri pingendi, discendi et ludendi parvulis manibus."
+  },
+  "Nav": {
+    "home": "Domus",
+    "books": "Libri",
+    "about": "De nobis",
+    "main": "Navigatio principalis",
+    "logo": "Bumble Nook, pagina prima",
+    "skip": "Transi ad contenta"
+  },
+  "Footer": {
+    "tagline": "Libri pingendi, discendi et ludendi parvulis manibus.",
+    "navigation": "Navigatio in ima pagina",
+    "language": "Lingua",
+    "copyright": "© {year} Bumble Nook"
+  },
+  "Home": {
+    "metaTitle": "Bumble Nook · Angulus iucundus pueris curiosis",
+    "metaDescription": "Libri pingendi, discendi et ludendi parvulis manibus.",
+    "title": "Angulus iucundus pueris curiosis",
+    "subtitle": "Libri pingendi, discendi et ludendi parvulis manibus",
+    "cta": "Vide libros nostros",
+    "browse": "Quaere per genera",
+    "newBooks": "Libri novi",
+    "allBooks": "Omnes libri",
+    "sampleBadge": "Gratis imprimendum",
+    "sampleTitle": "Proba antequam emas",
+    "sampleText": "Imprime domi paginas exemplares ex libro {title} et vide quomodo filiolo tuo placeant antequam emas."
+  },
+  "Categories": {
+    "coloring": "Lineae crassae parvis cerulis",
+    "learning": "Litterae, numeri et ductus",
+    "games": "Labyrinthi, paria et aenigmata"
+  },
+  "Age": {
+    "years": "Aetas: {range} annorum",
+    "months": "Aetas: {range} mensium"
+  },
+  "Books": {
+    "title": "Libri nostri",
+    "intro": "Gaudium sine scrinio pro parvulis. Aperi quemlibet librum ut paginas interiores videas.",
+    "all": "Omnes",
+    "filterLabel": "Libros per genera selige",
+    "emptyTitle": "Nulli adhuc libri hic sunt",
+    "reset": "Vide omnes libros",
+    "loading": "Libri onerantur…",
+    "loadMore": "Plura ostende",
+    "error": "Libros onerare non potuimus.",
+    "retry": "Iterum tempta",
+    "count": "{count, plural, one {# liber} other {# libri}}"
+  },
+  "Book": {
+    "breadcrumb": "Vestigia navigationis",
+    "back": "Omnes libri",
+    "buy": "Eme apud {label}",
+    "sample": "Depone exemplar gratuitum",
+    "opensOne": "{label} in nova scheda aperitur",
+    "opensMany": "Nexus tabernarum in nova scheda aperiuntur",
+    "flip": "Paginas evolve",
+    "related": "Plures libri huiusmodi",
+    "clickToZoom": "Preme ut amplifices",
+    "tapToZoom": "Tange ut amplifices",
+    "openViewer": "Amplifica {title}",
+    "showImage": "Ostende imaginem {number}",
+    "more": "+{count} plura"
+  },
+  "Viewer": {
+    "label": "Imagines libri {title}",
+    "counter": "{current} ex {total}",
+    "zoom": "Amplifica",
+    "close": "Claude",
+    "previous": "Imago prior",
+    "next": "Imago sequens",
+    "alt": "{title}, imago {current}",
+    "hintDesktop": "Bis preme ut amplifices. Sagittis paginas perlustra.",
+    "hintTouch": "Bis tange vel digitos diduc ut amplifices. Digitum trahe ad paginam sequentem."
+  },
+  "Video": {
+    "play": "Spectaculum paginarum libri {title} incipe",
+    "label": "Spectaculum paginarum libri {title}",
+    "close": "Claude"
+  },
+  "About": {
+    "metaTitle": "De nobis",
+    "metaDescription": "Cognosce Bumble Nook: libros exercitiorum tranquillos et laetos pro parvulis.",
+    "title": "De Bumble Nook",
+    "story": "Bumble Nook ad mensam culinariam ortum est ex simplici voto: ut libri exercitiorum parvulis essent tranquilli, spatiosi et vere iucundi. Lineas crassas et amicas in paginis ex una tantum parte impressis delineamus, ut parvae manus suo gradu pingere, ducere et explorare possint sine ulla confusione.",
+    "makeTitle": "Quae facimus",
+    "coloringTitle": "Libri pingendi",
+    "coloringText": "Figurae magnae et gratae cum argumentis lenibus, ut animalia silvestria et amici marini.",
+    "learningTitle": "Libri discendi",
+    "learningText": "Litteras ducere, numerare et forficibus primum uti per ludum, a secundo ad quintum annum.",
+    "gamesTitle": "Libri ludorum",
+    "gamesText": "Labyrinthi faciles, differentiae inveniendae et ludi parium ad horas postmeridianas quietas.",
+    "contactTitle": "Scribe nobis",
+    "contactText": "Habesne quaestiones de aetatibus, exemplaribus imprimendis vel mandatis magnis pro schola parvulorum tua? Scribe nobis quandocumque vis.",
+    "cta": "Vide libros nostros"
+  },
+  "NotFound": {
+    "title": "Paginam illam invenire non potuimus",
+    "text": "Apicula nostra ubique quaesivit, sed pagina illa avolavit. Ad pluteum librorum redeamus.",
+    "cta": "Vide libros nostros"
+  }
+}

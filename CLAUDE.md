@@ -11,7 +11,7 @@ Website that shows our children's books and sends buyers to marketplaces (Amazon
 - PostgreSQL + Drizzle ORM (`postgres` driver). Migrations live in `drizzle/` and are committed.
 - Better Auth: email and password only, public sign-up disabled. Admins are created with `npm run create-admin`.
 - S3-compatible storage through `@aws-sdk/client-s3`: MinIO locally, Supabase Storage in production, switched only by `S3_*` env vars. One private bucket; every file is served through a presigned URL.
-- next-intl for the public site (`src/i18n`, `messages/*.json`, `localePrefix: "as-needed"`, default `en`). Admin is English only.
+- next-intl for the public site (`src/i18n`, `messages/*.json`, `localePrefix: "as-needed"`, default `en`; locales en, es, fr, de, it, pt, nl, la, ja, zh, ko, hi). Every messages file must have the same keys as `en.json`. Admin is English only.
 - Redux Toolkit + RTK Query for client-side API calls (`src/store`). Separate stores for public and admin.
 - zod for all server-side input validation (`src/lib/validation.ts`).
 

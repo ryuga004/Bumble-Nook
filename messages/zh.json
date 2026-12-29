@@ -1,0 +1,107 @@
+{
+  "Metadata": {
+    "title": "Bumble Nook",
+    "description": "为小手准备的涂色书、学习书和游戏书。"
+  },
+  "Nav": {
+    "home": "首页",
+    "books": "图书",
+    "about": "关于我们",
+    "main": "主导航",
+    "logo": "Bumble Nook 首页",
+    "skip": "跳到正文"
+  },
+  "Footer": {
+    "tagline": "为小手准备的涂色书、学习书和游戏书。",
+    "navigation": "页脚导航",
+    "language": "语言",
+    "copyright": "© {year} Bumble Nook"
+  },
+  "Home": {
+    "metaTitle": "Bumble Nook · 好奇宝宝的温馨小天地",
+    "metaDescription": "为小手准备的涂色书、学习书和游戏书。",
+    "title": "好奇宝宝的温馨小天地",
+    "subtitle": "为小手准备的涂色书、学习书和游戏书",
+    "cta": "看看我们的书",
+    "browse": "按类别浏览",
+    "newBooks": "新书",
+    "allBooks": "全部图书",
+    "sampleBadge": "免费打印",
+    "sampleTitle": "先试后买",
+    "sampleText": "在家打印《{title}》的试读页，购买前先看看孩子喜不喜欢。"
+  },
+  "Categories": {
+    "coloring": "粗粗的线条，适合小蜡笔",
+    "learning": "字母、数字和描红练习",
+    "games": "迷宫、配对和拼图"
+  },
+  "Age": {
+    "years": "适合 {range} 岁",
+    "months": "适合 {range} 个月"
+  },
+  "Books": {
+    "title": "我们的图书",
+    "intro": "让小朋友远离屏幕的快乐时光。打开任意一本书，即可查看内页。",
+    "all": "全部",
+    "filterLabel": "按类别筛选图书",
+    "emptyTitle": "这里还没有图书",
+    "reset": "查看全部图书",
+    "loading": "正在加载图书…",
+    "loadMore": "加载更多",
+    "error": "无法加载图书。",
+    "retry": "重试",
+    "count": "{count, plural, other {# 本书}}"
+  },
+  "Book": {
+    "breadcrumb": "面包屑导航",
+    "back": "全部图书",
+    "buy": "在 {label} 购买",
+    "sample": "下载免费试读",
+    "opensOne": "在新标签页中打开 {label}",
+    "opensMany": "商店链接将在新标签页中打开",
+    "flip": "翻阅内页",
+    "related": "更多类似图书",
+    "clickToZoom": "点击放大",
+    "tapToZoom": "轻触放大",
+    "openViewer": "放大查看《{title}》",
+    "showImage": "显示第 {number} 张图片",
+    "more": "还有 {count} 张"
+  },
+  "Viewer": {
+    "label": "《{title}》的图片",
+    "counter": "{current} / {total}",
+    "zoom": "缩放",
+    "close": "关闭",
+    "previous": "上一张",
+    "next": "下一张",
+    "alt": "{title}，第 {current} 张图片",
+    "hintDesktop": "双击放大，使用箭头翻页。",
+    "hintTouch": "双击或双指缩放，滑动查看下一页。"
+  },
+  "Video": {
+    "play": "播放《{title}》的翻页视频",
+    "label": "《{title}》的翻页视频",
+    "close": "关闭"
+  },
+  "About": {
+    "metaTitle": "关于我们",
+    "metaDescription": "认识 Bumble Nook：为学龄前儿童打造的宁静、快乐的活动书。",
+    "title": "关于 Bumble Nook",
+    "story": "Bumble Nook 源于餐桌旁一个简单的心愿：为学龄前儿童做出宁静、舒朗、真正带来快乐的活动书。我们在单面印刷的页面上画出粗而亲切的线条，没有繁杂的干扰，让小手按自己的节奏涂色、描画和探索。",
+    "makeTitle": "我们做什么",
+    "coloringTitle": "涂色书",
+    "coloringText": "大而可爱的图案，搭配森林动物、海洋伙伴等温柔主题。",
+    "learningTitle": "学习书",
+    "learningText": "专为 2 至 5 岁设计的趣味字母描红、数数和剪刀启蒙练习。",
+    "gamesTitle": "游戏书",
+    "gamesText": "简单的迷宫、找不同和配对游戏，陪伴安静的午后。",
+    "contactTitle": "联系我们",
+    "contactText": "对适读年龄、可打印试读页或幼儿园批量订购有疑问？欢迎随时给我们留言。",
+    "cta": "看看我们的书"
+  },
+  "NotFound": {
+    "title": "找不到该页面",
+    "text": "我们的小蜜蜂找遍了各处，可那一页飞走了。一起回书架看看吧。",
+    "cta": "看看我们的书"
+  }
+}

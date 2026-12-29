@@ -1,0 +1,107 @@
+{
+  "Metadata": {
+    "title": "Bumble Nook",
+    "description": "Mal-, Lern- und Rätselbücher für kleine Hände."
+  },
+  "Nav": {
+    "home": "Startseite",
+    "books": "Bücher",
+    "about": "Über uns",
+    "main": "Hauptnavigation",
+    "logo": "Bumble Nook Startseite",
+    "skip": "Zum Inhalt springen"
+  },
+  "Footer": {
+    "tagline": "Mal-, Lern- und Rätselbücher für kleine Hände.",
+    "navigation": "Navigation in der Fußzeile",
+    "language": "Sprache",
+    "copyright": "© {year} Bumble Nook"
+  },
+  "Home": {
+    "metaTitle": "Bumble Nook · Eine gemütliche Ecke für neugierige Kinder",
+    "metaDescription": "Mal-, Lern- und Rätselbücher für kleine Hände.",
+    "title": "Eine gemütliche Ecke für neugierige Kinder",
+    "subtitle": "Mal-, Lern- und Rätselbücher für kleine Hände",
+    "cta": "Unsere Bücher",
+    "browse": "Nach Art stöbern",
+    "newBooks": "Neue Bücher",
+    "allBooks": "Alle Bücher",
+    "sampleBadge": "Gratis zum Ausdrucken",
+    "sampleTitle": "Erst ausprobieren, dann kaufen",
+    "sampleText": "Drucken Sie Probeseiten aus {title} zu Hause aus und sehen Sie vor dem Kauf, wie sie Ihrem Kind gefallen."
+  },
+  "Categories": {
+    "coloring": "Kräftige Linien für kleine Buntstifte",
+    "learning": "Buchstaben, Zahlen und Nachspuren",
+    "games": "Labyrinthe, Zuordnen und Rätsel"
+  },
+  "Age": {
+    "years": "{range} Jahre",
+    "months": "{range} Monate"
+  },
+  "Books": {
+    "title": "Unsere Bücher",
+    "intro": "Spaß ohne Bildschirm für die Kleinsten. Öffnen Sie ein Buch, um einen Blick hineinzuwerfen.",
+    "all": "Alle",
+    "filterLabel": "Bücher nach Kategorie filtern",
+    "emptyTitle": "Hier gibt es noch keine Bücher",
+    "reset": "Alle Bücher ansehen",
+    "loading": "Bücher werden geladen…",
+    "loadMore": "Mehr laden",
+    "error": "Die Bücher konnten nicht geladen werden.",
+    "retry": "Erneut versuchen",
+    "count": "{count, plural, one {# Buch} other {# Bücher}}"
+  },
+  "Book": {
+    "breadcrumb": "Brotkrumennavigation",
+    "back": "Alle Bücher",
+    "buy": "Bei {label} kaufen",
+    "sample": "Gratis-Leseprobe laden",
+    "opensOne": "Öffnet {label} in einem neuen Tab",
+    "opensMany": "Shop-Links öffnen sich in einem neuen Tab",
+    "flip": "Durch die Seiten blättern",
+    "related": "Mehr Bücher wie dieses",
+    "clickToZoom": "Zum Zoomen klicken",
+    "tapToZoom": "Zum Zoomen tippen",
+    "openViewer": "{title} vergrößern",
+    "showImage": "Bild {number} anzeigen",
+    "more": "+{count} weitere"
+  },
+  "Viewer": {
+    "label": "Bilder von {title}",
+    "counter": "{current} von {total}",
+    "zoom": "Zoom",
+    "close": "Schließen",
+    "previous": "Vorheriges Bild",
+    "next": "Nächstes Bild",
+    "alt": "{title}, Bild {current}",
+    "hintDesktop": "Doppelklicken zum Zoomen. Mit den Pfeilen durch die Seiten blättern.",
+    "hintTouch": "Doppeltippen oder mit zwei Fingern zoomen. Für die nächste Seite wischen."
+  },
+  "Video": {
+    "play": "Blättervideo zu {title} abspielen",
+    "label": "Blättervideo zu {title}",
+    "close": "Schließen"
+  },
+  "About": {
+    "metaTitle": "Über uns",
+    "metaDescription": "Lernen Sie Bumble Nook kennen: ruhige, fröhliche Beschäftigungsbücher für Vorschulkinder.",
+    "title": "Über Bumble Nook",
+    "story": "Bumble Nook begann am Küchentisch mit einem einfachen Wunsch: Beschäftigungsbücher für Vorschulkinder, die ruhig, luftig gestaltet und von Herzen fröhlich sind. Wir zeichnen dicke, freundliche Linien auf einseitig bedruckte Seiten, damit kleine Hände in ihrem eigenen Tempo malen, nachspuren und entdecken können – ganz ohne wildes Durcheinander.",
+    "makeTitle": "Was wir machen",
+    "coloringTitle": "Malbücher",
+    "coloringText": "Große, einladende Formen mit sanften Themen wie Waldtieren und Meeresfreunden.",
+    "learningTitle": "Lernbücher",
+    "learningText": "Spielerisches Buchstaben-Nachspuren, Zählen und erste Schneideübungen für Kinder von 2 bis 5 Jahren.",
+    "gamesTitle": "Rätselbücher",
+    "gamesText": "Einfache Labyrinthe, Fehlersuchbilder und Zuordnungsspiele für ruhige Nachmittage.",
+    "contactTitle": "Kontakt",
+    "contactText": "Fragen zu Altersangaben, Probeseiten zum Ausdrucken oder Großbestellungen für Ihren Kindergarten? Schreiben Sie uns jederzeit.",
+    "cta": "Unsere Bücher"
+  },
+  "NotFound": {
+    "title": "Diese Seite konnten wir nicht finden",
+    "text": "Unsere kleine Biene hat überall gesucht, aber die Seite ist davongeflogen. Zurück zum Bücherregal!",
+    "cta": "Unsere Bücher"
+  }
+}
