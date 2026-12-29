@@ -1,17 +1,15 @@
 import type { Metadata } from "next";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { redirect } from "next/navigation";
+import { LoginForm } from "@/components/admin/login-form";
+import { getAdmin } from "@/lib/admin";
 
 export const metadata: Metadata = { title: "Log in" };
 
-export default function LoginPage() {
+export default async function LoginPage() {
+  if (await getAdmin()) redirect("/");
   return (
     <main className="flex min-h-screen items-center justify-center p-6">
-      <Card className="w-full max-w-sm">
-        <CardHeader>
-          <CardTitle>Bumble Nook Admin</CardTitle>
-        </CardHeader>
-        <CardContent className="text-muted-foreground">Login form placeholder.</CardContent>
-      </Card>
+      <LoginForm />
     </main>
   );
 }

@@ -1,30 +1,107 @@
 {
   "Metadata": {
     "title": "Bumble Nook",
-    "description": "Libros infantiles para colorear, aprender y jugar."
+    "description": "Libros infantiles para colorear, aprender y jugar, pensados para manos pequeñas."
   },
   "Nav": {
     "home": "Inicio",
     "books": "Libros",
-    "about": "Acerca de"
+    "about": "Acerca de",
+    "main": "Navegación principal",
+    "logo": "Inicio de Bumble Nook",
+    "skip": "Saltar al contenido"
+  },
+  "Footer": {
+    "tagline": "Libros para colorear, aprender y jugar, para manos pequeñas.",
+    "navigation": "Navegación del pie de página",
+    "language": "Idioma",
+    "copyright": "© {year} Bumble Nook"
   },
   "Home": {
-    "title": "Bumble Nook",
-    "placeholder": "Página de inicio provisional. El diseño llegará pronto."
+    "metaTitle": "Bumble Nook · Un rincón acogedor para niños curiosos",
+    "metaDescription": "Libros para colorear, aprender y jugar, para manos pequeñas.",
+    "title": "Un rincón acogedor para niños curiosos",
+    "subtitle": "Libros para colorear, aprender y jugar, para manos pequeñas",
+    "cta": "Ver nuestros libros",
+    "browse": "Explora por tipo",
+    "newBooks": "Libros nuevos",
+    "allBooks": "Todos los libros",
+    "sampleBadge": "Imprimible gratis",
+    "sampleTitle": "Prueba antes de comprar",
+    "sampleText": "Imprime en casa páginas de muestra de {title} y descubre si le gustan a tu peque antes de comprar."
+  },
+  "Categories": {
+    "coloring": "Trazos gruesos para pequeñas ceras",
+    "learning": "Letras, números y trazos",
+    "games": "Laberintos, parejas y rompecabezas"
+  },
+  "Age": {
+    "years": "Edades {range}",
+    "months": "Edades {range} meses"
   },
   "Books": {
-    "title": "Libros",
-    "placeholder": "Lista de libros provisional. Aquí aparecerán los libros publicados."
+    "title": "Nuestros libros",
+    "intro": "Diversión sin pantallas para los más pequeños. Abre cualquier libro para ver sus páginas.",
+    "all": "Todos",
+    "filterLabel": "Filtrar libros por categoría",
+    "emptyTitle": "Todavía no hay libros aquí",
+    "reset": "Ver todos los libros",
+    "loading": "Cargando libros…",
+    "loadMore": "Cargar más",
+    "error": "No hemos podido cargar los libros.",
+    "retry": "Reintentar",
+    "count": "{count, plural, one {# libro} other {# libros}}"
   },
   "Book": {
-    "placeholder": "Página provisional del libro «{slug}»."
+    "breadcrumb": "Ruta de navegación",
+    "back": "Todos los libros",
+    "buy": "Comprar en {label}",
+    "sample": "Descargar muestra gratis",
+    "opensOne": "Abre {label} en una pestaña nueva",
+    "opensMany": "Las tiendas se abren en una pestaña nueva",
+    "flip": "Hojea las páginas",
+    "related": "Más libros como este",
+    "clickToZoom": "Haz clic para ampliar",
+    "tapToZoom": "Toca para ampliar",
+    "openViewer": "Ampliar {title}",
+    "showImage": "Mostrar imagen {number}",
+    "more": "+{count} más"
+  },
+  "Viewer": {
+    "label": "Imágenes de {title}",
+    "counter": "{current} de {total}",
+    "zoom": "Ampliar",
+    "close": "Cerrar",
+    "previous": "Imagen anterior",
+    "next": "Imagen siguiente",
+    "alt": "{title}, imagen {current}",
+    "hintDesktop": "Haz doble clic para ampliar. Usa las flechas para pasar las páginas.",
+    "hintTouch": "Toca dos veces o pellizca para ampliar. Desliza para ver la siguiente."
+  },
+  "Video": {
+    "play": "Reproducir el vídeo de {title}",
+    "label": "Vídeo de las páginas de {title}",
+    "close": "Cerrar"
   },
   "About": {
-    "title": "Acerca de",
-    "placeholder": "Página «Acerca de» provisional."
+    "metaTitle": "Acerca de nosotros",
+    "metaDescription": "Conoce Bumble Nook: libros de actividades tranquilos y alegres para preescolares.",
+    "title": "Acerca de Bumble Nook",
+    "story": "Bumble Nook nació en la mesa de la cocina con un deseo sencillo: libros de actividades tranquilos, amplios y verdaderamente alegres para preescolares. Dibujamos líneas gruesas y amables en páginas impresas por una sola cara para que las manos pequeñas puedan colorear, trazar y explorar a su ritmo, sin distracciones.",
+    "makeTitle": "Lo que hacemos",
+    "coloringTitle": "Libros para colorear",
+    "coloringText": "Formas grandes y acogedoras con temas tiernos como animales del bosque y amigos del mar.",
+    "learningTitle": "Libros de aprendizaje",
+    "learningText": "Trazado de letras, conteo y primeros recortes con tijeras, pensados para niños de 2 a 5 años.",
+    "gamesTitle": "Libros de juegos",
+    "gamesText": "Laberintos sencillos, busca las diferencias y juegos de parejas para tardes tranquilas.",
+    "contactTitle": "Contáctanos",
+    "contactText": "¿Dudas sobre edades, muestras imprimibles o pedidos al por mayor para tu escuela infantil? Escríbenos cuando quieras.",
+    "cta": "Ver nuestros libros"
   },
   "NotFound": {
-    "title": "Página no encontrada",
-    "back": "Volver al inicio"
+    "title": "No hemos encontrado esa página",
+    "text": "Nuestra abejita buscó por todas partes, pero esa página salió volando. Volvamos a la estantería.",
+    "cta": "Ver nuestros libros"
   }
 }

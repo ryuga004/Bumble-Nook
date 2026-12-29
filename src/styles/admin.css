@@ -2,7 +2,7 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-@source "../app/admin";
+@source "../app/(admin)";
 @source "../components/ui";
 @source "../components/admin";
 

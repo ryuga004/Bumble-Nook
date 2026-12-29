@@ -25,7 +25,7 @@ type AssetRow = typeof asset.$inferSelect;
 export const mediaUrl = (id: string) => `/api/media/${id}`;
 
 function toMedia(a: AssetRow): MediaDto {
-  return { id: a.id, url: mediaUrl(a.id), contentType: a.contentType, originalName: a.originalName };
+  return { id: a.id, url: mediaUrl(a.id), contentType: a.contentType, originalName: a.originalName, sizeBytes: a.sizeBytes };
 }
 
 function toCategory(c: typeof category.$inferSelect): CategoryDto {
@@ -192,15 +192,25 @@ export async function getPublishedBySlug(slug: string): Promise<PublicListingDet
 export async function getHome(): Promise<HomeDto> {
   const newestRows = await db.select().from(listing).where(published).orderBy(desc(listing.publishedAt)).limit(4);
   const [sample] = await db
-    .select({ slug: listing.slug, title: listing.title, a: asset })
+    .select({ id: listing.id, slug: listing.slug, title: listing.title, a: asset })
     .from(asset)
     .innerJoin(listing, eq(listing.id, asset.listingId))
     .where(and(published, eq(asset.role, "sample_pdf"), eq(asset.status, "ready")))
     .orderBy(desc(listing.publishedAt))
     .limit(1);
+  const [cover] = sample
+    ? await db
+        .select()
+        .from(asset)
+        .where(and(eq(asset.listingId, sample.id), eq(asset.role, "image"), eq(asset.status, "ready")))
+        .orderBy(asc(asset.position), asc(asset.createdAt))
+        .limit(1)
+    : [];
   return {
     newest: await cards(newestRows),
-    freeSample: sample ? { slug: sample.slug, title: sample.title, samplePdf: toMedia(sample.a) } : null,
+    freeSample: sample
+      ? { slug: sample.slug, title: sample.title, cover: cover ? toMedia(cover) : null, samplePdf: toMedia(sample.a) }
+      : null,
   };
 }
 

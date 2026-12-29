@@ -1,17 +1,24 @@
 import type { MetadataRoute } from "next";
 import { getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
+import { siteUrl } from "@/lib/seo";
+import { listPublished } from "@/server/listings";
 
-const PAGES = ["/", "/books", "/about"] as const;
+export const dynamic = "force-dynamic";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const site = process.env.SITE_URL ?? "http://localhost:3000";
-  const url = (href: string, locale: (typeof routing.locales)[number]) =>
-    `${site}${getPathname({ href, locale })}`;
-  return PAGES.map((href) => ({
+const PAGES = ["/", "/books", "/about"];
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const site = siteUrl();
+  const url = (href: string, locale: (typeof routing.locales)[number]) => `${site}${getPathname({ href, locale })}`;
+  const entry = (href: string, lastModified?: string) => ({
     url: url(href, routing.defaultLocale),
-    alternates: {
-      languages: Object.fromEntries(routing.locales.map((l) => [l, url(href, l)])),
-    },
-  }));
+    lastModified,
+    alternates: { languages: Object.fromEntries(routing.locales.map((l) => [l, url(href, l)])) },
+  });
+  const { items } = await listPublished({ type: "book", page: 1, limit: 50000 });
+  return [
+    ...PAGES.map((href) => entry(href)),
+    ...items.map((book) => entry(`/books/${book.slug}`, book.publishedAt ?? undefined)),
+  ];
 }

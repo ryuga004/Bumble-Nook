@@ -1,17 +1,26 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { fontVariables } from "@/components/public/fonts";
+import { NotFoundView } from "@/components/public/not-found-view";
 import "@/styles/public.css";
 
 export const metadata: Metadata = {
   title: "Page not found · Bumble Nook",
+  description: "We couldn't find that page.",
 };
 
 export default function GlobalNotFound() {
   return (
-    <html lang="en">
-      <body className="min-h-screen p-4">
-        <h1 className="text-2xl font-bold">Page not found</h1>
-        <Link href="/">Back to home</Link>
+    <html lang="en" className={fontVariables}>
+      <body className="flex min-h-dvh flex-col">
+        <main className="flex flex-1 flex-col">
+          <NotFoundView
+            title="We couldn't find that page"
+            text="Our little bee looked everywhere, but that page flew away."
+            action="Back to home"
+            href="/"
+            localized={false}
+          />
+        </main>
       </body>
     </html>
   );

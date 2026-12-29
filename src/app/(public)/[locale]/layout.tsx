@@ -3,8 +3,12 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { locale as localeParam } from "next/root-params";
-import { Link } from "@/i18n/navigation";
+import { fontVariables } from "@/components/public/fonts";
+import { Footer } from "@/components/public/footer";
+import { Header } from "@/components/public/header";
+import { PublicStoreProvider } from "@/components/public/public-store-provider";
 import { routing } from "@/i18n/routing";
+import { siteUrl } from "@/lib/seo";
 import "@/styles/public.css";
 
 export const viewport: Viewport = {
@@ -16,7 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = hasLocale(routing.locales, param) ? param : routing.defaultLocale;
   const t = await getTranslations({ locale, namespace: "Metadata" });
   return {
-    metadataBase: new URL(process.env.SITE_URL ?? "http://localhost:3000"),
+    metadataBase: new URL(siteUrl()),
     title: { default: t("title"), template: `%s · ${t("title")}` },
     description: t("description"),
     applicationName: "Bumble Nook",
@@ -42,17 +46,22 @@ export default async function PublicLayout({ children }: LayoutProps<"/[locale]"
   const t = await getTranslations({ locale, namespace: "Nav" });
 
   return (
-    <html lang={locale}>
-      <body className="min-h-screen">
+    <html lang={locale} className={fontVariables}>
+      <body className="flex min-h-dvh flex-col">
+        <a
+          href="#main"
+          className="sr-only z-50 rounded-full bg-surface-bright text-label-lg focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:inline-flex focus:min-h-12 focus:items-center focus:px-6"
+        >
+          {t("skip")}
+        </a>
         <NextIntlClientProvider>
-          <header className="border-b border-ink/10 p-4">
-            <nav className="flex gap-4">
-              <Link href="/">{t("home")}</Link>
-              <Link href="/books">{t("books")}</Link>
-              <Link href="/about">{t("about")}</Link>
-            </nav>
-          </header>
-          <main className="p-4">{children}</main>
+          <PublicStoreProvider>
+            <Header />
+            <main id="main" tabIndex={-1} className="flex flex-1 flex-col outline-none">
+              {children}
+            </main>
+            <Footer />
+          </PublicStoreProvider>
         </NextIntlClientProvider>
       </body>
     </html>

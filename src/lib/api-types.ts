@@ -7,7 +7,7 @@ export type Paginated<T> = { items: T[]; page: number; limit: number; total: num
 
 export type CategoryDto = { id: string; slug: string; name: string; position: number };
 
-export type MediaDto = { id: string; url: string; contentType: string; originalName: string };
+export type MediaDto = { id: string; url: string; contentType: string; originalName: string; sizeBytes: number };
 
 export type LinkDto = { label: string; url: string };
 
@@ -35,7 +35,7 @@ export type PublicListingDetailDto = ListingDetailDto & { related: ListingCardDt
 
 export type HomeDto = {
   newest: ListingCardDto[];
-  freeSample: { slug: string; title: string; samplePdf: MediaDto } | null;
+  freeSample: { slug: string; title: string; cover: MediaDto | null; samplePdf: MediaDto } | null;
 };
 
 export type AdminListingDto = ListingDetailDto & {
@@ -58,6 +58,6 @@ export type UploadTicketDto = {
   expiresIn: number;
 };
 
-export type UploadedAssetDto = MediaDto & { role: UploadRole; sizeBytes: number };
+export type UploadedAssetDto = MediaDto & { role: UploadRole };
 
 export type AdminMeDto = { id: string; name: string; email: string };

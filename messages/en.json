@@ -1,30 +1,107 @@
 {
   "Metadata": {
     "title": "Bumble Nook",
-    "description": "Children's books for colouring, learning and play."
+    "description": "Children's coloring, learning and game books for little hands."
   },
   "Nav": {
     "home": "Home",
     "books": "Books",
-    "about": "About"
+    "about": "About",
+    "main": "Main navigation",
+    "logo": "Bumble Nook home",
+    "skip": "Skip to content"
+  },
+  "Footer": {
+    "tagline": "Coloring, learning and game books for little hands.",
+    "navigation": "Footer navigation",
+    "language": "Language",
+    "copyright": "© {year} Bumble Nook"
   },
   "Home": {
-    "title": "Bumble Nook",
-    "placeholder": "Home page placeholder. The design comes next."
+    "metaTitle": "Bumble Nook · A cozy corner for curious kids",
+    "metaDescription": "Coloring, learning and game books for little hands.",
+    "title": "A cozy corner for curious kids",
+    "subtitle": "Coloring, learning and game books for little hands",
+    "cta": "See our books",
+    "browse": "Browse by kind",
+    "newBooks": "New books",
+    "allBooks": "All books",
+    "sampleBadge": "Free printable",
+    "sampleTitle": "Try before you buy",
+    "sampleText": "Print sample pages from {title} at home and see how your child enjoys them before you buy."
+  },
+  "Categories": {
+    "coloring": "Bold lines for little crayons",
+    "learning": "Letters, numbers, and tracing",
+    "games": "Mazes, matching, and puzzles"
+  },
+  "Age": {
+    "years": "Ages {range}",
+    "months": "Ages {range} months"
   },
   "Books": {
-    "title": "Books",
-    "placeholder": "Book list placeholder. Published listings will appear here."
+    "title": "Our books",
+    "intro": "Screen-free fun for little ones. Open any book to see inside pages.",
+    "all": "All",
+    "filterLabel": "Filter books by category",
+    "emptyTitle": "No books here yet",
+    "reset": "See all books",
+    "loading": "Loading books…",
+    "loadMore": "Load more",
+    "error": "We couldn't load the books.",
+    "retry": "Try again",
+    "count": "{count, plural, one {# book} other {# books}}"
   },
   "Book": {
-    "placeholder": "Book detail placeholder for “{slug}”."
+    "breadcrumb": "Breadcrumb",
+    "back": "All books",
+    "buy": "Buy on {label}",
+    "sample": "Download free sample",
+    "opensOne": "Opens {label} in a new tab",
+    "opensMany": "Store links open in a new tab",
+    "flip": "Flip through the pages",
+    "related": "More books like this",
+    "clickToZoom": "Click to zoom",
+    "tapToZoom": "Tap to zoom",
+    "openViewer": "Zoom in on {title}",
+    "showImage": "Show image {number}",
+    "more": "+{count} more"
+  },
+  "Viewer": {
+    "label": "Images of {title}",
+    "counter": "{current} of {total}",
+    "zoom": "Zoom",
+    "close": "Close",
+    "previous": "Previous image",
+    "next": "Next image",
+    "alt": "{title}, image {current}",
+    "hintDesktop": "Double-click to zoom. Use arrows to browse pages.",
+    "hintTouch": "Double-tap or pinch to zoom. Swipe for next page."
+  },
+  "Video": {
+    "play": "Play flip-through video of {title}",
+    "label": "Flip-through video of {title}",
+    "close": "Close"
   },
   "About": {
-    "title": "About",
-    "placeholder": "About page placeholder."
+    "metaTitle": "About us",
+    "metaDescription": "Meet Bumble Nook: calm, joyful activity books for preschoolers.",
+    "title": "About Bumble Nook",
+    "story": "Bumble Nook started at a kitchen table with a simple wish: activity books that feel calm, spacious, and genuinely joyful for preschoolers. We draw thick, friendly lines on single-sided pages so little hands can color, trace, and explore at their own pace without busy clutter.",
+    "makeTitle": "What we make",
+    "coloringTitle": "Coloring books",
+    "coloringText": "Big, welcoming shapes with gentle themes like woodland animals and ocean pals.",
+    "learningTitle": "Learning books",
+    "learningText": "Playful letter tracing, counting, and early scissor skills built for ages 2 to 5.",
+    "gamesTitle": "Game books",
+    "gamesText": "Easy mazes, spot-the-difference, and matching games for quiet afternoons.",
+    "contactTitle": "Contact us",
+    "contactText": "Questions about age ranges, printable samples, or wholesale orders for your preschool? Send us a note anytime.",
+    "cta": "See our books"
   },
   "NotFound": {
-    "title": "Page not found",
-    "back": "Back to home"
+    "title": "We couldn't find that page",
+    "text": "Our little bee looked everywhere, but that page flew away. Let's head back to the bookshelf.",
+    "cta": "See our books"
   }
 }
