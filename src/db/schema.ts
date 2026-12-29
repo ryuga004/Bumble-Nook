@@ -5,6 +5,7 @@ import {
   check,
   integer,
   pgEnum,
+  pgSchema,
   pgTable,
   primaryKey,
   text,
@@ -12,6 +13,11 @@ import {
   unique,
   uuid,
 } from "drizzle-orm/pg-core";
+
+const schemaName = process.env.DB_SCHEMA?.trim();
+const namespace = schemaName && schemaName !== "public" ? pgSchema(schemaName) : undefined;
+const table = (namespace ? namespace.table.bind(namespace) : pgTable) as typeof pgTable;
+const enumType = (namespace ? namespace.enum.bind(namespace) : pgEnum) as typeof pgEnum;
 
 const timestamps = {
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
@@ -21,7 +27,7 @@ const timestamps = {
     .$onUpdate(() => new Date()),
 };
 
-export const user = pgTable("user", {
+export const user = table("user", {
   id: text("id").primaryKey(),
   name: text("name").notNull(),
   email: text("email").notNull().unique(),
@@ -32,7 +38,7 @@ export const user = pgTable("user", {
   ...timestamps,
 });
 
-export const session = pgTable("session", {
+export const session = table("session", {
   id: text("id").primaryKey(),
   expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
   token: text("token").notNull().unique(),
@@ -44,7 +50,7 @@ export const session = pgTable("session", {
   ...timestamps,
 });
 
-export const account = pgTable("account", {
+export const account = table("account", {
   id: text("id").primaryKey(),
   accountId: text("account_id").notNull(),
   providerId: text("provider_id").notNull(),
@@ -61,7 +67,7 @@ export const account = pgTable("account", {
   ...timestamps,
 });
 
-export const verification = pgTable("verification", {
+export const verification = table("verification", {
   id: text("id").primaryKey(),
   identifier: text("identifier").notNull(),
   value: text("value").notNull(),
@@ -69,14 +75,14 @@ export const verification = pgTable("verification", {
   ...timestamps,
 });
 
-export const rateLimit = pgTable("rate_limit", {
+export const rateLimit = table("rate_limit", {
   id: text("id").primaryKey(),
   key: text("key").notNull().unique(),
   count: integer("count").notNull(),
   lastRequest: bigint("last_request", { mode: "number" }).notNull(),
 });
 
-export const listingType = pgEnum("listing_type", [
+export const listingType = enumType("listing_type", [
   "book",
   "printable",
   "digital",
@@ -84,13 +90,13 @@ export const listingType = pgEnum("listing_type", [
   "bundle",
 ]);
 
-export const listingStatus = pgEnum("listing_status", ["draft", "published", "archived"]);
+export const listingStatus = enumType("listing_status", ["draft", "published", "archived"]);
 
-export const assetRole = pgEnum("asset_role", ["image", "video", "sample_pdf", "download"]);
+export const assetRole = enumType("asset_role", ["image", "video", "sample_pdf", "download"]);
 
-export const assetStatus = pgEnum("asset_status", ["pending", "ready", "delete_pending"]);
+export const assetStatus = enumType("asset_status", ["pending", "ready", "delete_pending"]);
 
-export const category = pgTable("category", {
+export const category = table("category", {
   id: uuid("id").primaryKey().defaultRandom(),
   slug: text("slug").notNull().unique(),
   name: text("name").notNull(),
@@ -98,7 +104,7 @@ export const category = pgTable("category", {
   ...timestamps,
 });
 
-export const listing = pgTable(
+export const listing = table(
   "listing",
   {
     id: uuid("id").primaryKey().defaultRandom(),
@@ -121,7 +127,7 @@ export const listing = pgTable(
   ],
 );
 
-export const listingCategory = pgTable(
+export const listingCategory = table(
   "listing_category",
   {
     listingId: uuid("listing_id")
@@ -134,7 +140,7 @@ export const listingCategory = pgTable(
   (t) => [primaryKey({ columns: [t.listingId, t.categoryId] })],
 );
 
-export const listingLink = pgTable(
+export const listingLink = table(
   "listing_link",
   {
     id: uuid("id").primaryKey().defaultRandom(),
@@ -149,7 +155,7 @@ export const listingLink = pgTable(
   (t) => [unique("listing_link_listing_url_unique").on(t.listingId, t.url)],
 );
 
-export const asset = pgTable("asset", {
+export const asset = table("asset", {
   id: uuid("id").primaryKey().defaultRandom(),
   listingId: uuid("listing_id").references(() => listing.id, { onDelete: "set null" }),
   role: assetRole("role").notNull(),
