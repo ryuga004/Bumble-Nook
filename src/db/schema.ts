@@ -4,9 +4,7 @@ import {
   boolean,
   check,
   integer,
-  pgEnum,
   pgSchema,
-  pgTable,
   primaryKey,
   text,
   timestamp,
@@ -14,10 +12,9 @@ import {
   uuid,
 } from "drizzle-orm/pg-core";
 
-const schemaName = process.env.DB_SCHEMA?.trim();
-const namespace = schemaName && schemaName !== "public" ? pgSchema(schemaName) : undefined;
-const table = (namespace ? namespace.table.bind(namespace) : pgTable) as typeof pgTable;
-const enumType = (namespace ? namespace.enum.bind(namespace) : pgEnum) as typeof pgEnum;
+export const bumbleNook = pgSchema("bumble_nook");
+const table = bumbleNook.table.bind(bumbleNook);
+const enumType = bumbleNook.enum.bind(bumbleNook);
 
 const timestamps = {
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
