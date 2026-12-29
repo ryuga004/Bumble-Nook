@@ -81,7 +81,7 @@ const SAFE_METHODS = new Set(["GET", "HEAD", "OPTIONS"]);
 function assertSameOrigin(request: NextRequest) {
   if (SAFE_METHODS.has(request.method)) return;
   const origin = request.headers.get("origin");
-  if (!origin || origin !== config.adminUrl) {
+  if (!origin || origin !== config.siteOrigin) {
     throw new HttpError(403, "forbidden", "Cross-origin request rejected");
   }
 }

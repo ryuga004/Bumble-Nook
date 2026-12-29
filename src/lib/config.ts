@@ -11,10 +11,7 @@ export const config = {
   get publicHost() {
     return required("PUBLIC_HOST").toLowerCase();
   },
-  get adminHost() {
-    return required("ADMIN_HOST").toLowerCase();
-  },
-  get adminUrl() {
-    return required("BETTER_AUTH_URL").replace(/\/$/, "");
+  get siteOrigin() {
+    return new URL(required("SITE_URL")).origin;
   },
 };

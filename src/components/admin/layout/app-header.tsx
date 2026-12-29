@@ -12,7 +12,7 @@ export function AppHeader({ email }: { email: string }) {
         Skip to content
       </a>
       <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3 sm:px-6">
-        <Link href="/" className="rounded-sm font-semibold outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+        <Link href="/admin/listings" className="rounded-sm font-semibold outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
           Bumble Nook Admin
         </Link>
         <NavLinks />

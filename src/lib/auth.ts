@@ -5,12 +5,12 @@ import { nextCookies } from "better-auth/next-js";
 import { eq } from "drizzle-orm";
 import { db, schema } from "@/db";
 
-const adminUrl = process.env.BETTER_AUTH_URL;
+const baseURL = process.env.BETTER_AUTH_URL;
 
 export const auth = betterAuth({
-  baseURL: adminUrl,
+  baseURL,
   secret: process.env.BETTER_AUTH_SECRET,
-  trustedOrigins: adminUrl ? [adminUrl] : [],
+  trustedOrigins: baseURL ? [new URL(baseURL).origin] : [],
   database: drizzleAdapter(db, {
     provider: "pg",
     schema: {
@@ -18,6 +18,7 @@ export const auth = betterAuth({
       session: schema.session,
       account: schema.account,
       verification: schema.verification,
+      rateLimit: schema.rateLimit,
     },
   }),
   emailAndPassword: {
@@ -38,12 +39,13 @@ export const auth = betterAuth({
   },
   rateLimit: {
     enabled: true,
+    storage: "database",
     window: 60,
     max: 100,
     customRules: { "/sign-in/email": { window: 60, max: 5 } },
   },
   advanced: {
-    useSecureCookies: adminUrl?.startsWith("https://") ?? false,
+    useSecureCookies: baseURL?.startsWith("https://") ?? false,
     crossSubDomainCookies: { enabled: false },
   },
   databaseHooks: {

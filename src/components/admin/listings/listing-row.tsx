@@ -27,7 +27,7 @@ export function ListingRow({ listing }: { listing: AdminListingRowDto }) {
       </TableCell>
       <TableCell className="min-w-48 whitespace-normal">
         <Link
-          href={`/listings/${listing.id}`}
+          href={`/admin/listings/${listing.id}`}
           className="rounded-sm font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50"
         >
           {listing.title}

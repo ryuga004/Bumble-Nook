@@ -15,7 +15,7 @@ export function SignOutButton() {
     try {
       const result = await authClient.signOut();
       if (result.error) throw result.error;
-      router.replace("/login");
+      router.replace("/admin/login");
       router.refresh();
     } catch {
       setPending(false);

@@ -1,28 +1,31 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { getAdmin } from "@/lib/admin";
-import { config } from "@/lib/config";
 import { notFoundError, toErrorResponse, uuidParam } from "@/server/http";
 import { resolveMedia } from "@/server/uploads";
 
-export async function GET(request: NextRequest, { params }: { params: Promise<{ id: string }> }) {
-  let isAdminHost = false;
-  const fail = (error: unknown) => {
-    const res = toErrorResponse(error);
-    if (isAdminHost) res.headers.set("Cache-Control", "private, no-store");
-    return res;
-  };
+function redirect(url: string, cacheControl: string) {
+  const res = NextResponse.redirect(url, 302);
+  res.headers.set("Cache-Control", cacheControl);
+  return res;
+}
 
+export async function GET(request: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   try {
-    isAdminHost = request.headers.get("host")?.toLowerCase() === config.adminHost;
     const id = uuidParam((await params).id);
-    if (isAdminHost && !(await getAdmin())) return fail(notFoundError());
     const download = request.nextUrl.searchParams.get("download") === "1";
-    const url = await resolveMedia(id, { admin: isAdminHost, download });
-    if (!url) return fail(notFoundError());
-    const res = NextResponse.redirect(url, 302);
-    res.headers.set("Cache-Control", isAdminHost ? "private, no-store" : "public, max-age=300");
+
+    const publicUrl = await resolveMedia(id, { admin: false, download });
+    if (publicUrl) return redirect(publicUrl, "public, max-age=300");
+
+    if (await getAdmin()) {
+      const adminUrl = await resolveMedia(id, { admin: true, download });
+      if (adminUrl) return redirect(adminUrl, "private, no-store");
+    }
+
+    const res = toErrorResponse(notFoundError());
+    res.headers.set("Cache-Control", "private, no-store");
     return res;
   } catch (error) {
-    return fail(error);
+    return toErrorResponse(error);
   }
 }

@@ -30,7 +30,7 @@ export function LoginForm() {
         return;
       }
       startTransition(() => {
-        router.replace("/");
+        router.replace("/admin/listings");
         router.refresh();
       });
     } catch {

@@ -5,7 +5,6 @@ import { redirect } from "next/navigation";
 import { cache } from "react";
 import { db, schema } from "@/db";
 import { auth } from "@/lib/auth";
-import { config } from "@/lib/config";
 
 export type AdminUser = { id: string; name: string; email: string };
 
@@ -17,7 +16,6 @@ export class UnauthorizedError extends Error {
 
 export const getAdmin = cache(async (): Promise<AdminUser | null> => {
   const h = await headers();
-  if (h.get("host")?.toLowerCase() !== config.adminHost) return null;
   const session = await auth.api.getSession({ headers: h });
   if (!session) return null;
   const row = await db.query.user.findFirst({ where: eq(schema.user.id, session.user.id) });
@@ -27,7 +25,7 @@ export const getAdmin = cache(async (): Promise<AdminUser | null> => {
 
 export async function requireAdmin(): Promise<AdminUser> {
   const admin = await getAdmin();
-  if (!admin) redirect("/login");
+  if (!admin) redirect("/admin/login");
   return admin;
 }
 

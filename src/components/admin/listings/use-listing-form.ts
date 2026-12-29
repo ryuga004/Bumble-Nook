@@ -44,7 +44,7 @@ export function useListingForm(listing?: AdminListingDto) {
       toast.success(listing ? "Changes saved" : "Listing created");
       if (!listing) {
         setCreated(true);
-        router.replace(`/listings/${saved.id}`);
+        router.replace(`/admin/listings/${saved.id}`);
       }
     } catch (error) {
       const message = errorMessage(error);

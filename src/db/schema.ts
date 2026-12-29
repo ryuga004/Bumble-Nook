@@ -69,6 +69,13 @@ export const verification = pgTable("verification", {
   ...timestamps,
 });
 
+export const rateLimit = pgTable("rate_limit", {
+  id: text("id").primaryKey(),
+  key: text("key").notNull().unique(),
+  count: integer("count").notNull(),
+  lastRequest: bigint("last_request", { mode: "number" }).notNull(),
+});
+
 export const listingType = pgEnum("listing_type", [
   "book",
   "printable",

@@ -29,7 +29,7 @@ export function ListingRowActions({ listing }: { listing: AdminListingRowDto }) 
           <MoreHorizontalIcon aria-hidden />
         </DropdownMenuTrigger>
         <DropdownMenuContent align="end" className="w-44">
-          <DropdownMenuItem render={<Link href={`/listings/${id}`} />}>Edit</DropdownMenuItem>
+          <DropdownMenuItem render={<Link href={`/admin/listings/${id}`} />}>Edit</DropdownMenuItem>
           {status !== "archived" && (
             <DropdownMenuItem
               disabled={isChangingStatus}

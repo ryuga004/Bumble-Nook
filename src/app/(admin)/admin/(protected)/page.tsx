@@ -3,5 +3,5 @@ import { requireAdmin } from "@/lib/admin";
 
 export default async function AdminHome() {
   await requireAdmin();
-  redirect("/listings");
+  redirect("/admin/listings");
 }

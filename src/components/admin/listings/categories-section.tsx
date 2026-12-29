@@ -49,7 +49,7 @@ export function CategoriesSection({ state, update, errors }: SectionProps) {
         </fieldset>
       )}
       <FieldError id="categories-error" messages={errors.categoryIds} />
-      <Link href="/categories" className="w-fit text-sm underline underline-offset-4">
+      <Link href="/admin/categories" className="w-fit text-sm underline underline-offset-4">
         Manage categories
       </Link>
     </FormSection>

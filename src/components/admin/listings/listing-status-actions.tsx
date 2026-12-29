@@ -41,7 +41,7 @@ export function ListingStatusActions({ listing, disabled }: { listing: AdminList
         title={title}
         open={confirming}
         onOpenChange={setConfirming}
-        onDeleted={() => router.replace("/listings")}
+        onDeleted={() => router.replace("/admin/listings")}
       />
     </>
   );

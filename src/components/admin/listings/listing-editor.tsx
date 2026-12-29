@@ -22,7 +22,7 @@ export function ListingEditor({ id }: { id: string }) {
     return (
       <div className="grid justify-items-center gap-3 py-10">
         <p>Listing not found.</p>
-        <Link href="/listings" className={buttonVariants({ variant: "outline" })}>
+        <Link href="/admin/listings" className={buttonVariants({ variant: "outline" })}>
           Back to listings
         </Link>
       </div>

@@ -5,12 +5,12 @@ import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 
 const links = [
-  { href: "/listings", label: "Listings" },
-  { href: "/categories", label: "Categories" },
+  { href: "/admin/listings", label: "Listings" },
+  { href: "/admin/categories", label: "Categories" },
 ];
 
 export function NavLinks() {
-  const pathname = usePathname().replace(/^\/admin(?=\/|$)/, "") || "/";
+  const pathname = usePathname();
   return (
     <nav aria-label="Main" className="flex gap-1">
       {links.map(({ href, label }) => {

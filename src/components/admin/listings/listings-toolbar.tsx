@@ -58,7 +58,7 @@ export function ListingsToolbar() {
         options={typeOptions}
         onChange={(value) => dispatch(setListingQuery({ type: value === "all" ? undefined : value }))}
       />
-      <Link href="/listings/new" className={buttonVariants({ className: "ml-auto" })}>
+      <Link href="/admin/listings/new" className={buttonVariants({ className: "ml-auto" })}>
         <PlusIcon aria-hidden />
         New listing
       </Link>
