@@ -28,7 +28,8 @@
     "allBooks": "全部图书",
     "sampleBadge": "免费打印",
     "sampleTitle": "先试后买",
-    "sampleText": "在家打印《{title}》的试读页，购买前先看看孩子喜不喜欢。"
+    "sampleText": "在家打印《{title}》的试读页，购买前先看看孩子喜不喜欢。",
+    "allCategories": "全部 {count} 个分类"
   },
   "Categories": {
     "coloring": "粗粗的线条，适合小蜡笔",
@@ -50,13 +51,24 @@
     "loadMore": "加载更多",
     "error": "无法加载图书。",
     "retry": "重试",
-    "count": "{count, plural, other {# 本书}}"
+    "count": "{count, plural, other {# 本书}}",
+    "searchLabel": "搜索图书",
+    "searchPlaceholder": "按书名搜索",
+    "clearSearch": "清除搜索",
+    "allCategories": "全部 {count} 个分类",
+    "resultsFor": "{count, plural, other {# 本图书}}与“{query}”相关",
+    "noMatchTitle": "没有找到与“{query}”匹配的图书",
+    "noMatchText": "请检查拼写，或换个更短的词试试。",
+    "searchEverywhere": "搜索全部图书",
+    "emptyCategory": "“{category}”分类下还没有图书。",
+    "emptyShelfTitle": "新书即将上架",
+    "emptyShelfText": "欢迎常来看看新的涂色书、启蒙书和游戏书。",
+    "showing": "已显示 {shown} / {total}"
   },
   "Book": {
     "breadcrumb": "面包屑导航",
     "back": "全部图书",
     "buy": "在 {label} 购买",
-    "sample": "下载免费试读",
     "opensOne": "在新标签页中打开 {label}",
     "opensMany": "商店链接将在新标签页中打开",
     "flip": "翻阅内页",
@@ -65,7 +77,14 @@
     "tapToZoom": "轻触放大",
     "openViewer": "放大查看《{title}》",
     "showImage": "显示第 {number} 张图片",
-    "more": "还有 {count} 张"
+    "more": "还有 {count} 张",
+    "categories": "分类",
+    "moreCategories": "还有 {count} 个",
+    "showLess": "收起",
+    "readMore": "展开阅读",
+    "readLess": "收起",
+    "unavailable": "本书的购买链接即将上线。",
+    "sampleHint": "购买前先翻一翻"
   },
   "Viewer": {
     "label": "《{title}》的图片",
@@ -103,5 +122,39 @@
     "title": "找不到该页面",
     "text": "我们的小蜜蜂找遍了各处，可那一页飞走了。一起回书架看看吧。",
     "cta": "看看我们的书"
+  },
+  "Pdf": {
+    "label": "《{title}》试读页",
+    "badge": "免费试读",
+    "preview": "预览试读页",
+    "download": "下载 PDF",
+    "downloadWithSize": "下载 PDF（{size}）",
+    "close": "关闭",
+    "pages": "《{title}》的页面",
+    "page": "第 {current} 页，共 {total} 页",
+    "counter": "{current} / {total}",
+    "loading": "正在打开试读…",
+    "loadingProgress": "正在打开试读… {percent}%",
+    "errorTitle": "无法打开试读内容",
+    "errorText": "请检查网络后重试，或直接下载 PDF。",
+    "retry": "重试",
+    "previous": "上一页",
+    "next": "下一页",
+    "zoomIn": "放大",
+    "zoomOut": "缩小",
+    "fit": "适应宽度"
+  },
+  "Directory": {
+    "title": "全部分类",
+    "intro": "按主题、技能和活动查找图书。",
+    "searchLabel": "搜索分类",
+    "searchPlaceholder": "搜索分类",
+    "clear": "清除搜索",
+    "count": "{count, plural, other {# 个分类}}",
+    "jump": "按字母跳转",
+    "noMatchTitle": "没有找到与“{query}”匹配的分类",
+    "noMatchText": "换个更短或不同的词试试。",
+    "emptyTitle": "还没有分类",
+    "emptyText": "添加图书后，分类会显示在这里。"
   }
 }

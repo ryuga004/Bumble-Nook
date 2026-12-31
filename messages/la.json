@@ -28,7 +28,8 @@
     "allBooks": "Omnes libri",
     "sampleBadge": "Gratis imprimendum",
     "sampleTitle": "Proba antequam emas",
-    "sampleText": "Imprime domi paginas exemplares ex libro {title} et vide quomodo filiolo tuo placeant antequam emas."
+    "sampleText": "Imprime domi paginas exemplares ex libro {title} et vide quomodo filiolo tuo placeant antequam emas.",
+    "allCategories": "Omnia genera ({count})"
   },
   "Categories": {
     "coloring": "Lineae crassae parvis cerulis",
@@ -50,13 +51,24 @@
     "loadMore": "Plura ostende",
     "error": "Libros onerare non potuimus.",
     "retry": "Iterum tempta",
-    "count": "{count, plural, one {# liber} other {# libri}}"
+    "count": "{count, plural, one {# liber} other {# libri}}",
+    "searchLabel": "Libros quaerere",
+    "searchPlaceholder": "Quaere secundum titulum",
+    "clearSearch": "Quaestionem delere",
+    "allCategories": "Omnia genera ({count})",
+    "resultsFor": "{count, plural, one {# liber} other {# libri}} pro «{query}»",
+    "noMatchTitle": "Nulli libri cum «{query}» congruunt",
+    "noMatchText": "Orthographiam inspice aut verbum brevius tempta.",
+    "searchEverywhere": "In omnibus libris quaerere",
+    "emptyCategory": "Nondum sunt libri in genere {category}.",
+    "emptyShelfTitle": "Novi libri adveniunt",
+    "emptyShelfText": "Mox revertere ad novos libros colorandi, discendi et ludendi.",
+    "showing": "{shown} ex {total} monstrantur"
   },
   "Book": {
     "breadcrumb": "Vestigia navigationis",
     "back": "Omnes libri",
     "buy": "Eme apud {label}",
-    "sample": "Depone exemplar gratuitum",
     "opensOne": "{label} in nova scheda aperitur",
     "opensMany": "Nexus tabernarum in nova scheda aperiuntur",
     "flip": "Paginas evolve",
@@ -65,7 +77,14 @@
     "tapToZoom": "Tange ut amplifices",
     "openViewer": "Amplifica {title}",
     "showImage": "Ostende imaginem {number}",
-    "more": "+{count} plura"
+    "more": "+{count} plura",
+    "categories": "Genera",
+    "moreCategories": "+{count} plura",
+    "showLess": "Minus ostendere",
+    "readMore": "Plura legere",
+    "readLess": "Minus legere",
+    "unavailable": "Nexus ad tabernas huius libri mox aderunt.",
+    "sampleHint": "Intus inspice antequam emas"
   },
   "Viewer": {
     "label": "Imagines libri {title}",
@@ -103,5 +122,39 @@
     "title": "Paginam illam invenire non potuimus",
     "text": "Apicula nostra ubique quaesivit, sed pagina illa avolavit. Ad pluteum librorum redeamus.",
     "cta": "Vide libros nostros"
+  },
+  "Pdf": {
+    "label": "Paginae specimen libri {title}",
+    "badge": "Specimen gratuitum",
+    "preview": "Paginas specimen inspicere",
+    "download": "PDF depromere",
+    "downloadWithSize": "PDF depromere ({size})",
+    "close": "Claudere",
+    "pages": "Paginae libri {title}",
+    "page": "Pagina {current} ex {total}",
+    "counter": "{current} / {total}",
+    "loading": "Specimen aperitur…",
+    "loadingProgress": "Specimen aperitur… {percent}%",
+    "errorTitle": "Specimen aperire non potuimus",
+    "errorText": "Conexionem inspice et iterum tempta, aut PDF deprome.",
+    "retry": "Iterum temptare",
+    "previous": "Pagina prior",
+    "next": "Pagina sequens",
+    "zoomIn": "Amplificare",
+    "zoomOut": "Minuere",
+    "fit": "Ad latitudinem aptare"
+  },
+  "Directory": {
+    "title": "Omnia genera",
+    "intro": "Libros secundum argumentum, artem et actionem inveni.",
+    "searchLabel": "Genera quaerere",
+    "searchPlaceholder": "Genera quaerere",
+    "clear": "Quaestionem delere",
+    "count": "{count, plural, one {# genus} other {# genera}}",
+    "jump": "Ad litteram salire",
+    "noMatchTitle": "Nulla genera cum «{query}» congruunt",
+    "noMatchText": "Verbum brevius aut aliud tempta.",
+    "emptyTitle": "Nondum sunt genera",
+    "emptyText": "Genera hic apparebunt cum libri additi erunt."
   }
 }

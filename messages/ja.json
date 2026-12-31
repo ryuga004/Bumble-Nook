@@ -28,7 +28,8 @@
     "allBooks": "すべての本",
     "sampleBadge": "無料プリント",
     "sampleTitle": "買う前にお試し",
-    "sampleText": "『{title}』のサンプルページをおうちで印刷して、ご購入の前にお子さまの反応を確かめてみてください。"
+    "sampleText": "『{title}』のサンプルページをおうちで印刷して、ご購入の前にお子さまの反応を確かめてみてください。",
+    "allCategories": "全{count}カテゴリー"
   },
   "Categories": {
     "coloring": "小さなクレヨンにぴったりの太い線",
@@ -50,13 +51,24 @@
     "loadMore": "もっと見る",
     "error": "本を読み込めませんでした。",
     "retry": "もう一度試す",
-    "count": "{count, plural, other {#冊}}"
+    "count": "{count, plural, other {#冊}}",
+    "searchLabel": "絵本を検索",
+    "searchPlaceholder": "タイトルで検索",
+    "clearSearch": "検索をクリア",
+    "allCategories": "全{count}カテゴリー",
+    "resultsFor": "{count, plural, other {#冊}}（「{query}」の検索結果）",
+    "noMatchTitle": "「{query}」に一致する本はありません",
+    "noMatchText": "つづりを確認するか、短い言葉でお試しください。",
+    "searchEverywhere": "すべての本から検索",
+    "emptyCategory": "{category}の本はまだありません。",
+    "emptyShelfTitle": "新しい本がまもなく登場します",
+    "emptyShelfText": "ぬりえ、学び、ゲームの新しい本を、またのぞきに来てください。",
+    "showing": "{total}件中{shown}件を表示"
   },
   "Book": {
     "breadcrumb": "パンくずリスト",
     "back": "すべての本",
     "buy": "{label}で購入",
-    "sample": "無料サンプルをダウンロード",
     "opensOne": "{label}が新しいタブで開きます",
     "opensMany": "ストアのリンクは新しいタブで開きます",
     "flip": "ページをめくって見る",
@@ -65,7 +77,14 @@
     "tapToZoom": "タップで拡大",
     "openViewer": "『{title}』を拡大表示",
     "showImage": "画像{number}を表示",
-    "more": "ほか{count}件"
+    "more": "ほか{count}件",
+    "categories": "カテゴリー",
+    "moreCategories": "他{count}件",
+    "showLess": "閉じる",
+    "readMore": "続きを読む",
+    "readLess": "一部を表示",
+    "unavailable": "この本の販売リンクは近日公開です。",
+    "sampleHint": "ご購入前に中をのぞけます"
   },
   "Viewer": {
     "label": "『{title}』の画像",
@@ -103,5 +122,39 @@
     "title": "ページが見つかりませんでした",
     "text": "小さなハチがあちこち探しましたが、そのページは飛んでいってしまったようです。本棚に戻りましょう。",
     "cta": "本を見る"
+  },
+  "Pdf": {
+    "label": "{title}の見本ページ",
+    "badge": "無料サンプル",
+    "preview": "見本ページを見る",
+    "download": "PDFをダウンロード",
+    "downloadWithSize": "PDFをダウンロード（{size}）",
+    "close": "閉じる",
+    "pages": "{title}のページ",
+    "page": "{total}ページ中{current}ページ",
+    "counter": "{current} / {total}",
+    "loading": "サンプルを開いています…",
+    "loadingProgress": "サンプルを開いています… {percent}%",
+    "errorTitle": "サンプルを開けませんでした",
+    "errorText": "接続を確認してもう一度お試しいただくか、PDFをダウンロードしてください。",
+    "retry": "再試行",
+    "previous": "前のページ",
+    "next": "次のページ",
+    "zoomIn": "拡大",
+    "zoomOut": "縮小",
+    "fit": "幅に合わせる"
+  },
+  "Directory": {
+    "title": "すべてのカテゴリー",
+    "intro": "テーマ、スキル、あそびから本を探せます。",
+    "searchLabel": "カテゴリーを検索",
+    "searchPlaceholder": "カテゴリーを検索",
+    "clear": "検索をクリア",
+    "count": "{count, plural, other {#件のカテゴリー}}",
+    "jump": "頭文字へ移動",
+    "noMatchTitle": "「{query}」に一致するカテゴリーはありません",
+    "noMatchText": "短い言葉や別の言葉でお試しください。",
+    "emptyTitle": "カテゴリーはまだありません",
+    "emptyText": "本が追加されると、ここにカテゴリーが表示されます。"
   }
 }

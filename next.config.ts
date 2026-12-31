@@ -3,6 +3,14 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  images: {
+    localPatterns: [
+      { pathname: "/api/media/**", search: "" },
+      { pathname: "/images/**", search: "" },
+    ],
+    minimumCacheTTL: 60 * 60 * 24 * 7,
+    dangerouslyAllowLocalIP: process.env.NODE_ENV !== "production",
+  },
   experimental: {
     globalNotFound: true,
   },

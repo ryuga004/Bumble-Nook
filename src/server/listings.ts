@@ -5,6 +5,7 @@ import type {
   AdminListingDto,
   AdminListingRowDto,
   CategoryDto,
+  CategoryWithCountDto,
   HomeDto,
   LinkDto,
   ListingCardDto,
@@ -106,7 +107,10 @@ function toAdmin(row: ListingRow, rel: Rel): AdminListingDto {
 
 async function cards(rows: ListingRow[]) {
   const rel = await relations(rows.map((r) => r.id));
-  return rows.map((r) => toCard(r, rel));
+  return rows.map((r) => {
+    const card = toCard(r, rel);
+    return { ...card, categories: card.categories.slice(0, CARD_CATEGORIES) };
+  });
 }
 
 const published = eq(listing.status, "published");
@@ -125,15 +129,33 @@ export async function listCategories(): Promise<CategoryDto[]> {
   return rows.map(toCategory);
 }
 
+const titleContains = (text: string) => ilike(listing.title, `%${text.replace(/[%_\\]/g, "\\$&")}%`);
+
+const CARD_CATEGORIES = 3;
+
+export async function listPublicCategories(): Promise<CategoryWithCountDto[]> {
+  const bookCount = count(listing.id);
+  const rows = await db
+    .select({ c: category, bookCount })
+    .from(category)
+    .innerJoin(listingCategory, eq(listingCategory.categoryId, category.id))
+    .innerJoin(listing, and(eq(listing.id, listingCategory.listingId), published, eq(listing.type, "book")))
+    .groupBy(category.id)
+    .orderBy(asc(category.position), asc(category.name));
+  return rows.map((r) => ({ ...toCategory(r.c), bookCount: r.bookCount }));
+}
+
 export async function listPublished(q: {
   type?: ListingType;
   category?: string;
+  q?: string;
   page: number;
   limit: number;
 }): Promise<Paginated<ListingCardDto>> {
   const filters: SQL[] = [published];
   if (q.type) filters.push(eq(listing.type, q.type));
   if (q.category) filters.push(inCategorySlug(q.category));
+  if (q.q) filters.push(titleContains(q.q));
   const where = and(...filters);
   const [rows, [{ total }]] = await Promise.all([
     db
@@ -224,7 +246,7 @@ export async function listAdmin(q: {
   const filters: SQL[] = [];
   if (q.status) filters.push(eq(listing.status, q.status));
   if (q.type) filters.push(eq(listing.type, q.type));
-  if (q.q) filters.push(ilike(listing.title, `%${q.q.replace(/[%_\\]/g, "\\$&")}%`));
+  if (q.q) filters.push(titleContains(q.q));
   const where = filters.length ? and(...filters) : undefined;
   const [rows, [{ total }]] = await Promise.all([
     db

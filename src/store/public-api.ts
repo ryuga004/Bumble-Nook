@@ -1,6 +1,6 @@
 import { createApi } from "@reduxjs/toolkit/query/react";
 import type {
-  CategoryDto,
+  CategoryWithCountDto,
   HomeDto,
   ListingCardDto,
   Paginated,
@@ -12,6 +12,7 @@ import { createBaseQuery } from "./base-query";
 export type PublicListingsParams = {
   type?: ListingType;
   category?: string;
+  q?: string;
   page?: number;
   limit?: number;
 };
@@ -25,7 +26,7 @@ export const publicApi = createApi({
       query: () => "/home",
       providesTags: [{ type: "Listing", id: "LIST" }],
     }),
-    getCategories: build.query<CategoryDto[], void>({
+    getCategories: build.query<CategoryWithCountDto[], void>({
       query: () => "/categories",
       providesTags: [{ type: "Category", id: "LIST" }],
     }),

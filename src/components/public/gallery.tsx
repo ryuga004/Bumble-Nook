@@ -36,8 +36,8 @@ export function Gallery({ images, title }: { images: MediaDto[]; title: string }
           <CoverImage
             media={current}
             alt={title}
-            sizes="(min-width: 1024px) 520px, 100vw"
-            eager
+            sizes="(min-width: 1200px) 520px, (min-width: 768px) 45vw, 100vw"
+            priority
             className="object-contain transition-transform duration-[250ms] ease-image motion-safe:group-hover:scale-[1.04]"
           />
         </span>
@@ -62,7 +62,7 @@ export function Gallery({ images, title }: { images: MediaDto[]; title: string }
                 className={`block aspect-square w-full rounded-md border-2 bg-surface-container p-1 ${i === index ? "border-navy" : "border-transparent"}`}
               >
                 <span className="relative block size-full overflow-hidden rounded-sm">
-                  <Image src={media.url} alt="" fill sizes="130px" unoptimized className="object-cover" />
+                  <Image src={media.url} alt="" fill sizes="120px" className="object-cover" />
                 </span>
               </button>
             </li>

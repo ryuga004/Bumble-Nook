@@ -28,7 +28,8 @@
     "allBooks": "All books",
     "sampleBadge": "Free printable",
     "sampleTitle": "Try before you buy",
-    "sampleText": "Print sample pages from {title} at home and see how your child enjoys them before you buy."
+    "sampleText": "Print sample pages from {title} at home and see how your child enjoys them before you buy.",
+    "allCategories": "All {count} categories"
   },
   "Categories": {
     "coloring": "Bold lines for little crayons",
@@ -50,13 +51,24 @@
     "loadMore": "Load more",
     "error": "We couldn't load the books.",
     "retry": "Try again",
-    "count": "{count, plural, one {# book} other {# books}}"
+    "count": "{count, plural, one {# book} other {# books}}",
+    "searchLabel": "Search books",
+    "searchPlaceholder": "Search by title",
+    "clearSearch": "Clear search",
+    "allCategories": "All {count} categories",
+    "resultsFor": "{count, plural, one {# book} other {# books}} for “{query}”",
+    "noMatchTitle": "No books match “{query}”",
+    "noMatchText": "Check the spelling or try a shorter word.",
+    "searchEverywhere": "Search all books",
+    "emptyCategory": "There are no books in {category} yet.",
+    "emptyShelfTitle": "New books are on their way",
+    "emptyShelfText": "Check back soon for fresh coloring, learning and game books.",
+    "showing": "Showing {shown} of {total}"
   },
   "Book": {
     "breadcrumb": "Breadcrumb",
     "back": "All books",
     "buy": "Buy on {label}",
-    "sample": "Download free sample",
     "opensOne": "Opens {label} in a new tab",
     "opensMany": "Store links open in a new tab",
     "flip": "Flip through the pages",
@@ -65,7 +77,14 @@
     "tapToZoom": "Tap to zoom",
     "openViewer": "Zoom in on {title}",
     "showImage": "Show image {number}",
-    "more": "+{count} more"
+    "more": "+{count} more",
+    "categories": "Categories",
+    "moreCategories": "+{count} more",
+    "showLess": "Show less",
+    "readMore": "Read more",
+    "readLess": "Read less",
+    "unavailable": "Store links for this book are coming soon.",
+    "sampleHint": "Peek inside before you buy"
   },
   "Viewer": {
     "label": "Images of {title}",
@@ -103,5 +122,39 @@
     "title": "We couldn't find that page",
     "text": "Our little bee looked everywhere, but that page flew away. Let's head back to the bookshelf.",
     "cta": "See our books"
+  },
+  "Pdf": {
+    "label": "Sample pages of {title}",
+    "badge": "Free sample",
+    "preview": "Preview sample pages",
+    "download": "Download PDF",
+    "downloadWithSize": "Download PDF ({size})",
+    "close": "Close",
+    "pages": "Pages of {title}",
+    "page": "Page {current} of {total}",
+    "counter": "{current} / {total}",
+    "loading": "Opening sample…",
+    "loadingProgress": "Opening sample… {percent}%",
+    "errorTitle": "We couldn't open the sample",
+    "errorText": "Check your connection and try again, or download the PDF instead.",
+    "retry": "Try again",
+    "previous": "Previous page",
+    "next": "Next page",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "fit": "Fit to width"
+  },
+  "Directory": {
+    "title": "All categories",
+    "intro": "Find books by theme, skill and activity.",
+    "searchLabel": "Search categories",
+    "searchPlaceholder": "Search categories",
+    "clear": "Clear search",
+    "count": "{count, plural, one {# category} other {# categories}}",
+    "jump": "Jump to letter",
+    "noMatchTitle": "No categories match “{query}”",
+    "noMatchText": "Try a shorter or different word.",
+    "emptyTitle": "No categories yet",
+    "emptyText": "Categories appear here once books are added."
   }
 }

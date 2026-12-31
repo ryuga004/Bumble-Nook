@@ -28,7 +28,8 @@
     "allBooks": "Todos os livros",
     "sampleBadge": "Grátis para imprimir",
     "sampleTitle": "Experimente antes de comprar",
-    "sampleText": "Imprima em casa páginas de amostra de {title} e veja se a criança gosta antes de comprar."
+    "sampleText": "Imprima em casa páginas de amostra de {title} e veja se a criança gosta antes de comprar.",
+    "allCategories": "Todas as {count} categorias"
   },
   "Categories": {
     "coloring": "Traços grossos para pequenos lápis de cera",
@@ -50,13 +51,24 @@
     "loadMore": "Carregar mais",
     "error": "Não foi possível carregar os livros.",
     "retry": "Tentar de novo",
-    "count": "{count, plural, one {# livro} many {# de livros} other {# livros}}"
+    "count": "{count, plural, one {# livro} many {# de livros} other {# livros}}",
+    "searchLabel": "Pesquisar livros",
+    "searchPlaceholder": "Pesquisar por título",
+    "clearSearch": "Limpar pesquisa",
+    "allCategories": "Todas as {count} categorias",
+    "resultsFor": "{count, plural, one {# livro} many {# de livros} other {# livros}} para “{query}”",
+    "noMatchTitle": "Nenhum livro corresponde a “{query}”",
+    "noMatchText": "Verifique a ortografia ou tente uma palavra mais curta.",
+    "searchEverywhere": "Pesquisar em todos os livros",
+    "emptyCategory": "Ainda não há livros em {category}.",
+    "emptyShelfTitle": "Há livros novos a caminho",
+    "emptyShelfText": "Volte em breve para ver novos livros para colorir, aprender e brincar.",
+    "showing": "A mostrar {shown} de {total}"
   },
   "Book": {
     "breadcrumb": "Trilha de navegação",
     "back": "Todos os livros",
     "buy": "Comprar na {label}",
-    "sample": "Baixar amostra grátis",
     "opensOne": "Abre {label} em uma nova aba",
     "opensMany": "Os links das lojas abrem em uma nova aba",
     "flip": "Folhear as páginas",
@@ -65,7 +77,14 @@
     "tapToZoom": "Toque para ampliar",
     "openViewer": "Ampliar {title}",
     "showImage": "Mostrar imagem {number}",
-    "more": "Mais {count}"
+    "more": "Mais {count}",
+    "categories": "Categorias",
+    "moreCategories": "+{count} mais",
+    "showLess": "Ver menos",
+    "readMore": "Ler mais",
+    "readLess": "Ler menos",
+    "unavailable": "As ligações para as lojas deste livro chegam em breve.",
+    "sampleHint": "Espreite por dentro antes de comprar"
   },
   "Viewer": {
     "label": "Imagens de {title}",
@@ -103,5 +122,39 @@
     "title": "Não encontramos essa página",
     "text": "Nossa abelhinha procurou por toda parte, mas a página voou para longe. Vamos voltar para a estante.",
     "cta": "Ver os livros"
+  },
+  "Pdf": {
+    "label": "Páginas de amostra de {title}",
+    "badge": "Amostra grátis",
+    "preview": "Ver páginas de amostra",
+    "download": "Descarregar PDF",
+    "downloadWithSize": "Descarregar PDF ({size})",
+    "close": "Fechar",
+    "pages": "Páginas de {title}",
+    "page": "Página {current} de {total}",
+    "counter": "{current} / {total}",
+    "loading": "A abrir a amostra…",
+    "loadingProgress": "A abrir a amostra… {percent}%",
+    "errorTitle": "Não foi possível abrir a amostra",
+    "errorText": "Verifique a ligação e tente novamente, ou descarregue o PDF.",
+    "retry": "Tentar novamente",
+    "previous": "Página anterior",
+    "next": "Página seguinte",
+    "zoomIn": "Ampliar",
+    "zoomOut": "Reduzir",
+    "fit": "Ajustar à largura"
+  },
+  "Directory": {
+    "title": "Todas as categorias",
+    "intro": "Encontre livros por tema, competência e atividade.",
+    "searchLabel": "Pesquisar categorias",
+    "searchPlaceholder": "Pesquisar categorias",
+    "clear": "Limpar pesquisa",
+    "count": "{count, plural, one {# categoria} many {# de categorias} other {# categorias}}",
+    "jump": "Ir para a letra",
+    "noMatchTitle": "Nenhuma categoria corresponde a “{query}”",
+    "noMatchText": "Tente uma palavra mais curta ou diferente.",
+    "emptyTitle": "Ainda não há categorias",
+    "emptyText": "As categorias aparecem aqui quando forem adicionados livros."
   }
 }

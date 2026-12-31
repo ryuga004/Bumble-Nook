@@ -28,7 +28,8 @@
     "allBooks": "Alle boeken",
     "sampleBadge": "Gratis printen",
     "sampleTitle": "Eerst proberen, dan kopen",
-    "sampleText": "Print thuis voorbeeldpagina's uit {title} en kijk hoe je kind ervan geniet voordat je het boek koopt."
+    "sampleText": "Print thuis voorbeeldpagina's uit {title} en kijk hoe je kind ervan geniet voordat je het boek koopt.",
+    "allCategories": "Alle {count} categorieën"
   },
   "Categories": {
     "coloring": "Dikke lijnen voor kleine krijtjes",
@@ -50,13 +51,24 @@
     "loadMore": "Meer laden",
     "error": "We konden de boeken niet laden.",
     "retry": "Opnieuw proberen",
-    "count": "{count, plural, one {# boek} other {# boeken}}"
+    "count": "{count, plural, one {# boek} other {# boeken}}",
+    "searchLabel": "Boeken zoeken",
+    "searchPlaceholder": "Zoek op titel",
+    "clearSearch": "Zoekopdracht wissen",
+    "allCategories": "Alle {count} categorieën",
+    "resultsFor": "{count, plural, one {# boek} other {# boeken}} voor ‘{query}’",
+    "noMatchTitle": "Geen boeken gevonden voor ‘{query}’",
+    "noMatchText": "Controleer de spelling of probeer een korter woord.",
+    "searchEverywhere": "Zoek in alle boeken",
+    "emptyCategory": "Er zijn nog geen boeken in {category}.",
+    "emptyShelfTitle": "Nieuwe boeken zijn onderweg",
+    "emptyShelfText": "Kom snel terug voor nieuwe kleur-, leer- en spelletjesboeken.",
+    "showing": "{shown} van {total} weergegeven"
   },
   "Book": {
     "breadcrumb": "Kruimelpad",
     "back": "Alle boeken",
     "buy": "Koop bij {label}",
-    "sample": "Download gratis voorbeeld",
     "opensOne": "Opent {label} in een nieuw tabblad",
     "opensMany": "Winkellinks openen in een nieuw tabblad",
     "flip": "Blader door de pagina's",
@@ -65,7 +77,14 @@
     "tapToZoom": "Tik om te zoomen",
     "openViewer": "Inzoomen op {title}",
     "showImage": "Toon afbeelding {number}",
-    "more": "+{count} meer"
+    "more": "+{count} meer",
+    "categories": "Categorieën",
+    "moreCategories": "+{count} meer",
+    "showLess": "Minder tonen",
+    "readMore": "Meer lezen",
+    "readLess": "Minder lezen",
+    "unavailable": "Winkellinks voor dit boek volgen binnenkort.",
+    "sampleHint": "Kijk even binnenin voor je koopt"
   },
   "Viewer": {
     "label": "Afbeeldingen van {title}",
@@ -103,5 +122,39 @@
     "title": "We konden die pagina niet vinden",
     "text": "Ons bijtje heeft overal gezocht, maar die pagina is weggevlogen. Laten we teruggaan naar de boekenplank.",
     "cta": "Bekijk onze boeken"
+  },
+  "Pdf": {
+    "label": "Voorbeeldpagina's van {title}",
+    "badge": "Gratis voorbeeld",
+    "preview": "Voorbeeldpagina's bekijken",
+    "download": "PDF downloaden",
+    "downloadWithSize": "PDF downloaden ({size})",
+    "close": "Sluiten",
+    "pages": "Pagina's van {title}",
+    "page": "Pagina {current} van {total}",
+    "counter": "{current} / {total}",
+    "loading": "Voorbeeld wordt geopend…",
+    "loadingProgress": "Voorbeeld wordt geopend… {percent}%",
+    "errorTitle": "We konden het voorbeeld niet openen",
+    "errorText": "Controleer je verbinding en probeer het opnieuw, of download de PDF.",
+    "retry": "Opnieuw proberen",
+    "previous": "Vorige pagina",
+    "next": "Volgende pagina",
+    "zoomIn": "Inzoomen",
+    "zoomOut": "Uitzoomen",
+    "fit": "Passend op breedte"
+  },
+  "Directory": {
+    "title": "Alle categorieën",
+    "intro": "Vind boeken op thema, vaardigheid en activiteit.",
+    "searchLabel": "Categorieën zoeken",
+    "searchPlaceholder": "Categorieën zoeken",
+    "clear": "Zoekopdracht wissen",
+    "count": "{count, plural, one {# categorie} other {# categorieën}}",
+    "jump": "Ga naar letter",
+    "noMatchTitle": "Geen categorieën gevonden voor ‘{query}’",
+    "noMatchText": "Probeer een korter of ander woord.",
+    "emptyTitle": "Nog geen categorieën",
+    "emptyText": "Categorieën verschijnen hier zodra er boeken zijn toegevoegd."
   }
 }

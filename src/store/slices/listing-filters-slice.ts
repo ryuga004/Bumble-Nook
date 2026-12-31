@@ -1,22 +1,24 @@
 import { createSlice, type PayloadAction } from "@reduxjs/toolkit";
 
-export type ListingFiltersState = { category: string | null; page: number };
+export type ListingFiltersState = { key: string; page: number };
 
-const initialState: ListingFiltersState = { category: null, page: 1 };
+const initialState: ListingFiltersState = { key: "", page: 1 };
 
 export const listingFiltersSlice = createSlice({
   name: "listingFilters",
   initialState,
   reducers: {
-    setCategory(state, action: PayloadAction<string | null>) {
-      state.category = action.payload;
+    setFilterKey(state, action: PayloadAction<string>) {
+      if (state.key === action.payload) return;
+      state.key = action.payload;
       state.page = 1;
     },
-    setPage(state, action: PayloadAction<number>) {
-      state.page = action.payload;
+    setPage(state, action: PayloadAction<{ key: string; page: number }>) {
+      state.key = action.payload.key;
+      state.page = action.payload.page;
     },
     reset: () => initialState,
   },
 });
 
-export const { setCategory, setPage, reset } = listingFiltersSlice.actions;
+export const { setFilterKey, setPage, reset } = listingFiltersSlice.actions;

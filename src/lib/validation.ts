@@ -159,6 +159,7 @@ export const adminListingQuerySchema = z.object({
 export const publicListingQuerySchema = z.object({
   type: z.enum(LISTING_TYPES).optional(),
   category: z.string().trim().max(80).regex(SLUG_PATTERN).optional(),
+  q: z.string().trim().max(100).optional().transform((v) => v || undefined),
   page: z.coerce.number().int().min(1).max(10000).default(1),
   limit: z.coerce.number().int().min(1).max(50).default(24),
 });

@@ -7,6 +7,8 @@ export type Paginated<T> = { items: T[]; page: number; limit: number; total: num
 
 export type CategoryDto = { id: string; slug: string; name: string; position: number };
 
+export type CategoryWithCountDto = CategoryDto & { bookCount: number };
+
 export type MediaDto = { id: string; url: string; contentType: string; originalName: string; sizeBytes: number };
 
 export type LinkDto = { label: string; url: string };

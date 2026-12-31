@@ -6,7 +6,8 @@ import { cache } from "react";
 import { AgeBadge } from "@/components/public/age-badge";
 import { BookGrid } from "@/components/public/book-card";
 import { BuyLinks, MobileBuyBar } from "@/components/public/buy-links";
-import { CategoryTag } from "@/components/public/category-tag";
+import { CategoryList } from "@/components/public/category-list";
+import { ExpandableText } from "@/components/public/expandable-text";
 import { Gallery } from "@/components/public/gallery";
 import { containerClass, Section } from "@/components/public/section";
 import { VideoDialog } from "@/components/public/video-dialog";
@@ -76,15 +77,16 @@ export default async function BookPage({ params }: PageProps<"/[locale]/books/[s
       <article className={`grid items-start gap-6 md:grid-cols-2 md:gap-12 ${containerClass}`}>
         <Gallery images={book.images} title={book.title} />
         <div className="flex min-w-0 flex-col gap-4 md:gap-6">
-          <div className="flex flex-wrap items-center gap-2">
-            <AgeBadge min={book.ageMinMonths} max={book.ageMaxMonths} />
-            {book.categories.map((c) => (
-              <CategoryTag key={c.id} slug={c.slug} name={c.name} />
-            ))}
-          </div>
-          <h1 className="font-heading text-display-lg-mobile text-balance break-words md:text-display-lg">{book.title}</h1>
-          <p className="max-w-prose text-body-md whitespace-pre-line text-on-surface-variant md:text-body-lg">{book.description}</p>
-          <BuyLinks links={book.links} samplePdf={book.samplePdf} />
+          <AgeBadge min={book.ageMinMonths} max={book.ageMaxMonths} />
+          <h1 className="font-heading text-headline-lg-mobile text-balance wrap-anywhere md:text-display-lg">{book.title}</h1>
+          <CategoryList categories={book.categories} />
+          {book.description && (
+            <ExpandableText
+              text={book.description}
+              className="max-w-prose text-body-md text-on-surface-variant md:text-body-lg"
+            />
+          )}
+          <BuyLinks links={book.links} samplePdf={book.samplePdf} title={book.title} />
           {book.video && (
             <section className="flex flex-col gap-2 pt-2">
               <h2 className="font-heading text-headline-md md:text-title-lg">{t("flip")}</h2>

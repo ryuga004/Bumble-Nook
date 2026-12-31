@@ -68,6 +68,43 @@
   --text-label-md--font-weight: 700;
 
   --ease-image: cubic-bezier(0.2, 0, 0, 1);
+  --ease-lift: cubic-bezier(0.3, 0.7, 0.4, 1);
+
+  --shadow-card: 0 1px 2px rgb(34 48 74 / 0.06), 0 2px 6px rgb(34 48 74 / 0.06);
+  --shadow-lift: 0 6px 12px -4px rgb(34 48 74 / 0.14), 0 16px 32px -12px rgb(34 48 74 / 0.2);
+  --shadow-book: 0 10px 24px -10px rgb(34 48 74 / 0.35);
+
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-fade-in: fade-in 200ms var(--ease-image) both;
+  --animate-rise: rise 300ms var(--ease-lift) both;
+
+  @keyframes shimmer {
+    from {
+      background-position: 150% 0;
+    }
+    to {
+      background-position: -50% 0;
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes bee-float {
+    50% {
+      transform: translateY(-4px) rotate(-3deg);
+    }
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+  }
 }
 
 @theme inline {
@@ -112,5 +149,77 @@
       animation-iteration-count: 1 !important;
       scroll-behavior: auto !important;
     }
+  }
+}
+
+@utility skeleton {
+  background-color: var(--color-surface-container-high);
+  background-image: linear-gradient(
+    100deg,
+    transparent 30%,
+    rgb(255 255 255 / 0.55) 50%,
+    transparent 70%
+  );
+  background-size: 200% 100%;
+  animation: var(--animate-shimmer);
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility wrap-anywhere {
+  overflow-wrap: anywhere;
+}
+
+@layer components {
+  .book-cover {
+    position: relative;
+    transform-origin: left center;
+    transition:
+      transform 300ms var(--ease-lift),
+      box-shadow 300ms var(--ease-lift);
+  }
+
+  .book-cover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border-radius: inherit;
+    background: linear-gradient(
+      90deg,
+      rgb(34 48 74 / 0.18) 0,
+      rgb(255 255 255 / 0.25) 2.5%,
+      transparent 6%,
+      transparent 94%,
+      rgb(34 48 74 / 0.06) 100%
+    );
+  }
+
+  .book-card {
+    transition:
+      transform 250ms var(--ease-lift),
+      box-shadow 250ms var(--ease-lift),
+      background-color 150ms ease-out;
+  }
+
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .book-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lift);
+    }
+
+    .book-card:hover .book-cover {
+      transform: perspective(900px) rotateY(-9deg);
+      box-shadow: var(--shadow-book);
+    }
+  }
+
+  .book-card:active {
+    transform: translateY(-1px) scale(0.99);
   }
 }

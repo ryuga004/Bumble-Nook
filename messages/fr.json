@@ -28,7 +28,8 @@
     "allBooks": "Tous les livres",
     "sampleBadge": "Gratuit à imprimer",
     "sampleTitle": "Essayez avant d'acheter",
-    "sampleText": "Imprimez chez vous des pages d'essai de {title} et voyez si votre enfant les aime avant d'acheter."
+    "sampleText": "Imprimez chez vous des pages d'essai de {title} et voyez si votre enfant les aime avant d'acheter.",
+    "allCategories": "Les {count} catégories"
   },
   "Categories": {
     "coloring": "De gros traits pour les petits crayons",
@@ -50,13 +51,24 @@
     "loadMore": "Voir plus",
     "error": "Impossible de charger les livres.",
     "retry": "Réessayer",
-    "count": "{count, plural, one {# livre} many {# de livres} other {# livres}}"
+    "count": "{count, plural, one {# livre} many {# de livres} other {# livres}}",
+    "searchLabel": "Rechercher des livres",
+    "searchPlaceholder": "Rechercher par titre",
+    "clearSearch": "Effacer la recherche",
+    "allCategories": "Les {count} catégories",
+    "resultsFor": "{count, plural, one {# livre} many {# de livres} other {# livres}} pour « {query} »",
+    "noMatchTitle": "Aucun livre ne correspond à « {query} »",
+    "noMatchText": "Vérifiez l'orthographe ou essayez un mot plus court.",
+    "searchEverywhere": "Chercher dans tous les livres",
+    "emptyCategory": "Il n'y a pas encore de livres dans {category}.",
+    "emptyShelfTitle": "De nouveaux livres arrivent",
+    "emptyShelfText": "Revenez bientôt découvrir de nouveaux livres de coloriage, d'apprentissage et de jeux.",
+    "showing": "{shown} sur {total} affichés"
   },
   "Book": {
     "breadcrumb": "Fil d'Ariane",
     "back": "Tous les livres",
     "buy": "Acheter sur {label}",
-    "sample": "Extrait gratuit à télécharger",
     "opensOne": "Ouvre {label} dans un nouvel onglet",
     "opensMany": "Les liens vers les boutiques s'ouvrent dans un nouvel onglet",
     "flip": "Feuilleter les pages",
@@ -65,7 +77,14 @@
     "tapToZoom": "Touchez pour zoomer",
     "openViewer": "Zoomer sur {title}",
     "showImage": "Afficher l'image {number}",
-    "more": "+{count} autres"
+    "more": "+{count} autres",
+    "categories": "Catégories",
+    "moreCategories": "+{count} autres",
+    "showLess": "Voir moins",
+    "readMore": "Lire la suite",
+    "readLess": "Réduire",
+    "unavailable": "Les liens vers les boutiques arrivent bientôt pour ce livre.",
+    "sampleHint": "Jetez un œil avant d'acheter"
   },
   "Viewer": {
     "label": "Images de {title}",
@@ -103,5 +122,39 @@
     "title": "Page introuvable",
     "text": "Notre petite abeille a cherché partout, mais cette page s'est envolée. Retournons à la bibliothèque.",
     "cta": "Voir nos livres"
+  },
+  "Pdf": {
+    "label": "Pages d'essai de {title}",
+    "badge": "Extrait gratuit",
+    "preview": "Voir les pages d'essai",
+    "download": "Télécharger le PDF",
+    "downloadWithSize": "Télécharger le PDF ({size})",
+    "close": "Fermer",
+    "pages": "Pages de {title}",
+    "page": "Page {current} sur {total}",
+    "counter": "{current} / {total}",
+    "loading": "Ouverture de l'extrait…",
+    "loadingProgress": "Ouverture de l'extrait… {percent} %",
+    "errorTitle": "Impossible d'ouvrir l'extrait",
+    "errorText": "Vérifiez votre connexion et réessayez, ou téléchargez le PDF.",
+    "retry": "Réessayer",
+    "previous": "Page précédente",
+    "next": "Page suivante",
+    "zoomIn": "Zoomer",
+    "zoomOut": "Dézoomer",
+    "fit": "Ajuster à la largeur"
+  },
+  "Directory": {
+    "title": "Toutes les catégories",
+    "intro": "Trouvez des livres par thème, compétence et activité.",
+    "searchLabel": "Rechercher des catégories",
+    "searchPlaceholder": "Rechercher des catégories",
+    "clear": "Effacer la recherche",
+    "count": "{count, plural, one {# catégorie} many {# de catégories} other {# catégories}}",
+    "jump": "Aller à la lettre",
+    "noMatchTitle": "Aucune catégorie ne correspond à « {query} »",
+    "noMatchText": "Essayez un mot plus court ou différent.",
+    "emptyTitle": "Pas encore de catégories",
+    "emptyText": "Les catégories apparaîtront ici dès que des livres seront ajoutés."
   }
 }

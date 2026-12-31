@@ -6,7 +6,7 @@ import { listPublished } from "@/server/listings";
 
 export const dynamic = "force-dynamic";
 
-const PAGES = ["/", "/books", "/about"];
+const PAGES = ["/", "/books", "/categories", "/about"];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const site = siteUrl();

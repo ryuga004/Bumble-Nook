@@ -28,7 +28,8 @@
     "allBooks": "सभी किताबें",
     "sampleBadge": "मुफ़्त प्रिंट करें",
     "sampleTitle": "खरीदने से पहले आज़माएँ",
-    "sampleText": "{title} के नमूना पन्ने घर पर प्रिंट करें और खरीदने से पहले देखें कि आपके बच्चे को वे कितने पसंद आते हैं।"
+    "sampleText": "{title} के नमूना पन्ने घर पर प्रिंट करें और खरीदने से पहले देखें कि आपके बच्चे को वे कितने पसंद आते हैं।",
+    "allCategories": "सभी {count} श्रेणियाँ"
   },
   "Categories": {
     "coloring": "नन्हे क्रेयॉन के लिए मोटी रेखाएँ",
@@ -50,13 +51,24 @@
     "loadMore": "और दिखाएँ",
     "error": "हम किताबें लोड नहीं कर पाए।",
     "retry": "फिर कोशिश करें",
-    "count": "{count, plural, one {# किताब} other {# किताबें}}"
+    "count": "{count, plural, one {# किताब} other {# किताबें}}",
+    "searchLabel": "किताबें खोजें",
+    "searchPlaceholder": "शीर्षक से खोजें",
+    "clearSearch": "खोज साफ़ करें",
+    "allCategories": "सभी {count} श्रेणियाँ",
+    "resultsFor": "“{query}” के लिए {count, plural, one {# किताब} other {# किताबें}}",
+    "noMatchTitle": "“{query}” से मेल खाती कोई किताब नहीं",
+    "noMatchText": "वर्तनी जाँचें या कोई छोटा शब्द आज़माएँ।",
+    "searchEverywhere": "सभी किताबों में खोजें",
+    "emptyCategory": "{category} में अभी कोई किताब नहीं है।",
+    "emptyShelfTitle": "नई किताबें आने वाली हैं",
+    "emptyShelfText": "रंग भरने, सीखने और खेल की नई किताबों के लिए जल्द फिर आएँ।",
+    "showing": "{total} में से {shown} दिखाई गईं"
   },
   "Book": {
     "breadcrumb": "ब्रेडक्रम्ब",
     "back": "सभी किताबें",
     "buy": "{label} पर खरीदें",
-    "sample": "मुफ़्त नमूना डाउनलोड करें",
     "opensOne": "{label} नए टैब में खुलता है",
     "opensMany": "स्टोर लिंक नए टैब में खुलते हैं",
     "flip": "पन्ने पलटकर देखें",
@@ -65,7 +77,14 @@
     "tapToZoom": "ज़ूम के लिए टैप करें",
     "openViewer": "{title} को ज़ूम करके देखें",
     "showImage": "चित्र {number} दिखाएँ",
-    "more": "+{count} और"
+    "more": "+{count} और",
+    "categories": "श्रेणियाँ",
+    "moreCategories": "+{count} और",
+    "showLess": "कम दिखाएँ",
+    "readMore": "और पढ़ें",
+    "readLess": "कम पढ़ें",
+    "unavailable": "इस किताब के स्टोर लिंक जल्द आ रहे हैं।",
+    "sampleHint": "खरीदने से पहले अंदर झाँकें"
   },
   "Viewer": {
     "label": "{title} के चित्र",
@@ -103,5 +122,39 @@
     "title": "हमें वह पेज नहीं मिला",
     "text": "हमारी नन्ही मधुमक्खी ने हर जगह ढूँढा, पर वह पन्ना तो उड़ गया। चलिए, किताबों की अलमारी पर लौटें।",
     "cta": "हमारी किताबें देखें"
+  },
+  "Pdf": {
+    "label": "{title} के नमूना पन्ने",
+    "badge": "मुफ़्त नमूना",
+    "preview": "नमूना पन्ने देखें",
+    "download": "PDF डाउनलोड करें",
+    "downloadWithSize": "PDF डाउनलोड करें ({size})",
+    "close": "बंद करें",
+    "pages": "{title} के पन्ने",
+    "page": "{total} में से पन्ना {current}",
+    "counter": "{current} / {total}",
+    "loading": "नमूना खुल रहा है…",
+    "loadingProgress": "नमूना खुल रहा है… {percent}%",
+    "errorTitle": "हम नमूना नहीं खोल सके",
+    "errorText": "अपना कनेक्शन जाँचकर फिर कोशिश करें, या PDF डाउनलोड करें।",
+    "retry": "फिर कोशिश करें",
+    "previous": "पिछला पन्ना",
+    "next": "अगला पन्ना",
+    "zoomIn": "ज़ूम इन करें",
+    "zoomOut": "ज़ूम आउट करें",
+    "fit": "चौड़ाई में फ़िट करें"
+  },
+  "Directory": {
+    "title": "सभी श्रेणियाँ",
+    "intro": "विषय, कौशल और गतिविधि के अनुसार किताबें खोजें।",
+    "searchLabel": "श्रेणियाँ खोजें",
+    "searchPlaceholder": "श्रेणियाँ खोजें",
+    "clear": "खोज साफ़ करें",
+    "count": "{count, plural, one {# श्रेणी} other {# श्रेणियाँ}}",
+    "jump": "अक्षर पर जाएँ",
+    "noMatchTitle": "“{query}” से मेल खाती कोई श्रेणी नहीं",
+    "noMatchText": "कोई छोटा या दूसरा शब्द आज़माएँ।",
+    "emptyTitle": "अभी कोई श्रेणी नहीं",
+    "emptyText": "किताबें जुड़ते ही श्रेणियाँ यहाँ दिखेंगी।"
   }
 }

@@ -13,13 +13,15 @@ function allowedHosts(): Set<string> {
 
 const isAdminPath = (p: string) => p === "/admin" || p.startsWith("/admin/");
 
+const isImageSource = (p: string) => p.startsWith("/api/media/") || p.startsWith("/images/");
+
 export function proxy(request: NextRequest) {
+  const { pathname } = request.nextUrl;
   const host = request.headers.get("host")?.toLowerCase();
+  if (!host && isImageSource(pathname)) return NextResponse.next();
   if (!host || !allowedHosts().has(host)) {
     return new NextResponse("Unknown host", { status: 400 });
   }
-
-  const { pathname } = request.nextUrl;
 
   if (isAdminPath(pathname) || pathname.startsWith("/api/admin/") || pathname.startsWith("/api/auth/")) {
     const res = NextResponse.next();

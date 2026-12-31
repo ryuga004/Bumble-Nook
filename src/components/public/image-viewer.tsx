@@ -101,8 +101,7 @@ export function ImageViewer({
                     src={image.url}
                     alt={t("alt", { title, current: index + 1 })}
                     fill
-                    sizes="(min-width: 768px) 672px, 100vw"
-                    unoptimized
+                    sizes="(min-width: 768px) 1008px, 150vw"
                     loading="eager"
                     draggable={false}
                     className="object-contain"
@@ -129,6 +128,7 @@ export function ImageViewer({
             )}
             <div className="flex flex-1 flex-wrap justify-center gap-2" aria-hidden="true">
               {many &&
+                images.length <= 12 &&
                 images.map((m, i) => (
                   <span key={m.id} className={`size-2.5 rounded-full ${i === index ? "bg-surface-bright" : "bg-outline"}`} />
                 ))}
