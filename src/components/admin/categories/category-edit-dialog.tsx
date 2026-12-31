@@ -44,7 +44,7 @@ export function CategoryEditDialog({ category }: { category: CategoryDto }) {
         setErrors({});
       }}
     >
-      <DialogTrigger render={<Button variant="outline" size="sm" />}>
+      <DialogTrigger render={<Button variant="outline" className="h-9 px-3" />}>
         Edit<span className="sr-only"> {category.name}</span>
       </DialogTrigger>
       <DialogContent>

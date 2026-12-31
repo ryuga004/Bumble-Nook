@@ -1,6 +1,8 @@
 import { createApi } from "@reduxjs/toolkit/query/react";
 import type {
+  AdminCategoryDto,
   AdminListingDto,
+  AdminOverviewDto,
   AdminListingRowDto,
   AdminMeDto,
   CategoryDto,
@@ -44,6 +46,10 @@ export const adminApi = createApi({
       query: () => "/me",
       providesTags: ["Me"],
     }),
+    getAdminOverview: build.query<AdminOverviewDto, void>({
+      query: () => "/overview",
+      providesTags: [listingList, categoryList],
+    }),
     getAdminListings: build.query<Paginated<AdminListingRowDto>, AdminListingsParams>({
       query: (params) => ({ url: "/listings", params }),
       providesTags: (result) => [
@@ -71,7 +77,7 @@ export const adminApi = createApi({
       query: (id) => ({ url: `/listings/${id}`, method: "DELETE" }),
       invalidatesTags: (_result, _error, id) => [{ type: "Listing", id }, listingList],
     }),
-    getAdminCategories: build.query<CategoryDto[], void>({
+    getAdminCategories: build.query<AdminCategoryDto[], void>({
       query: () => "/categories",
       providesTags: [categoryList],
     }),
@@ -101,6 +107,7 @@ export const adminApi = createApi({
 
 export const {
   useGetMeQuery,
+  useGetAdminOverviewQuery,
   useGetAdminListingsQuery,
   useGetAdminListingQuery,
   useCreateListingMutation,

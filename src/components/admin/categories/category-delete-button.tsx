@@ -3,12 +3,12 @@
 import { useState } from "react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
-import type { CategoryDto } from "@/lib/api-types";
+import type { AdminCategoryDto } from "@/lib/api-types";
 import { useDeleteCategoryMutation } from "@/store/admin-api";
 import { errorMessage } from "../api-errors";
 import { ConfirmDialog } from "../confirm-dialog";
 
-export function CategoryDeleteButton({ category }: { category: CategoryDto }) {
+export function CategoryDeleteButton({ category }: { category: AdminCategoryDto }) {
   const [open, setOpen] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [deleteCategory, { isLoading }] = useDeleteCategoryMutation();
@@ -29,7 +29,7 @@ export function CategoryDeleteButton({ category }: { category: CategoryDto }) {
     <>
       <Button
         variant="destructive"
-        size="sm"
+        className="h-9 px-3"
         onClick={() => {
           setError(null);
           setOpen(true);
@@ -41,7 +41,11 @@ export function CategoryDeleteButton({ category }: { category: CategoryDto }) {
         open={open}
         onOpenChange={setOpen}
         title={`Delete “${category.name}”?`}
-        description="This cannot be undone."
+        description={
+          category.listingCount > 0
+            ? `It is used by ${category.listingCount} listing${category.listingCount === 1 ? "" : "s"}. Remove it from those listings first.`
+            : "This cannot be undone."
+        }
         confirmLabel="Delete"
         pending={isLoading}
         error={error}

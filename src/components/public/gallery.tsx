@@ -38,6 +38,7 @@ export function Gallery({ images, title }: { images: MediaDto[]; title: string }
             alt={title}
             sizes="(min-width: 1200px) 520px, (min-width: 768px) 45vw, 100vw"
             priority
+            shimmer={false}
             className="object-contain transition-transform duration-[250ms] ease-image motion-safe:group-hover:scale-[1.04]"
           />
         </span>

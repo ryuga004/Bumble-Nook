@@ -7,7 +7,7 @@ export function FormSection({ title, description, children }: FormSectionProps) 
   return (
     <Card>
       <CardHeader>
-        <CardTitle>
+        <CardTitle className="text-lg font-semibold">
           <h2>{title}</h2>
         </CardTitle>
         {description && <CardDescription>{description}</CardDescription>}

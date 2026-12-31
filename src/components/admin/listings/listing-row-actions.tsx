@@ -24,11 +24,11 @@ export function ListingRowActions({ listing }: { listing: AdminListingRowDto }) 
     <>
       <DropdownMenu>
         <DropdownMenuTrigger
-          render={<Button variant="ghost" size="icon-sm" aria-label={`Actions for ${title}`} />}
+          render={<Button variant="ghost" size="icon-lg" className="size-9" aria-label={`More actions for ${title}`} />}
         >
-          <MoreHorizontalIcon aria-hidden />
+          <MoreHorizontalIcon aria-hidden className="size-5" />
         </DropdownMenuTrigger>
-        <DropdownMenuContent align="end" className="w-44">
+        <DropdownMenuContent align="end" className="w-52">
           <DropdownMenuItem render={<Link href={`/admin/listings/${id}`} />}>Edit</DropdownMenuItem>
           {status !== "archived" && (
             <DropdownMenuItem

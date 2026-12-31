@@ -71,7 +71,7 @@ export function LinksSection({ state, update, errors }: SectionProps) {
                 <Button
                   type="button"
                   variant="destructive"
-                  size="icon-sm"
+                  size="icon"
                   aria-label={`Remove link ${index + 1}`}
                   onClick={() => update((current) => ({ links: current.links.filter((l) => l.key !== link.key) }))}
                 >

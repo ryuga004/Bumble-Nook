@@ -1,32 +1,26 @@
 "use client";
 
-import { PlusIcon } from "lucide-react";
-import Link from "next/link";
+import { SearchIcon, XIcon } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { buttonVariants } from "@/components/ui/button";
+import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useDebouncedValue } from "@/hooks/use-debounced-value";
-import { LISTING_STATUSES, LISTING_TYPES, type ListingStatus, type ListingType } from "@/lib/validation";
+import { LISTING_TYPES, type ListingType } from "@/lib/validation";
 import { useAdminDispatch, useAdminSelector } from "@/store/hooks";
 import { setListingQuery } from "@/store/slices/admin-ui-slice";
-import { STATUS_LABELS, TYPE_LABELS } from "./labels";
+import { TYPE_LABELS } from "./labels";
 import { OptionSelect } from "./option-select";
 
-const statusOptions = [
-  { value: "all" as const, label: "All statuses" },
-  ...LISTING_STATUSES.map((value) => ({ value, label: STATUS_LABELS[value] })),
-];
 const typeOptions = [
   { value: "all" as const, label: "All types" },
   ...LISTING_TYPES.map((value) => ({ value, label: TYPE_LABELS[value] })),
 ];
 
-export function ListingsToolbar() {
+export function ListingsToolbar({ onClear }: { onClear: () => void }) {
   const dispatch = useAdminDispatch();
   const { q, status, type } = useAdminSelector((state) => state.adminUi.listingQuery);
   const [search, setSearch] = useState(q);
   const debounced = useDebouncedValue(search.trim(), 300);
-
   const applied = useRef(q);
 
   useEffect(() => {
@@ -35,33 +29,54 @@ export function ListingsToolbar() {
     dispatch(setListingQuery({ q: debounced }));
   }, [debounced, dispatch]);
 
+  const filtered = Boolean(q || status || type);
+
   return (
-    <div className="flex flex-wrap items-center gap-2" role="search">
-      <Input
-        type="search"
-        aria-label="Search listings by title"
-        placeholder="Search titles…"
-        maxLength={100}
-        value={search}
-        onChange={(event) => setSearch(event.target.value)}
-        className="w-full sm:w-64"
-      />
-      <OptionSelect<"all" | ListingStatus>
-        label="Filter by status"
-        value={status ?? "all"}
-        options={statusOptions}
-        onChange={(value) => dispatch(setListingQuery({ status: value === "all" ? undefined : value }))}
-      />
+    <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center" role="search">
+      <div className="relative w-full sm:max-w-md sm:flex-1">
+        <SearchIcon aria-hidden className="pointer-events-none absolute top-1/2 left-3 size-5 -translate-y-1/2 text-muted-foreground" />
+        <Input
+          type="search"
+          aria-label="Search listings by title"
+          placeholder="Search by title…"
+          maxLength={100}
+          value={search}
+          onChange={(event) => setSearch(event.target.value)}
+          className="h-11 bg-background pr-10 pl-10 text-base"
+        />
+        {search && (
+          <button
+            type="button"
+            onClick={() => setSearch("")}
+            aria-label="Clear search"
+            className="absolute top-1/2 right-1.5 inline-flex size-8 -translate-y-1/2 items-center justify-center rounded-md text-muted-foreground hover:bg-muted hover:text-foreground"
+          >
+            <XIcon aria-hidden className="size-4" />
+          </button>
+        )}
+      </div>
       <OptionSelect<"all" | ListingType>
         label="Filter by type"
         value={type ?? "all"}
         options={typeOptions}
         onChange={(value) => dispatch(setListingQuery({ type: value === "all" ? undefined : value }))}
+        className="h-11 w-full bg-background sm:w-44"
       />
-      <Link href="/admin/listings/new" className={buttonVariants({ className: "ml-auto" })}>
-        <PlusIcon aria-hidden />
-        New listing
-      </Link>
+      {filtered && (
+        <Button
+          variant="ghost"
+          size="lg"
+          className="h-11 self-start sm:self-auto"
+          onClick={() => {
+            setSearch("");
+            applied.current = "";
+            onClear();
+          }}
+        >
+          <XIcon aria-hidden />
+          Clear filters
+        </Button>
+      )}
     </div>
   );
 }

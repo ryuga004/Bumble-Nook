@@ -2,8 +2,11 @@ import "server-only";
 import { and, asc, count, desc, eq, exists, ilike, inArray, ne, sql, type SQL } from "drizzle-orm";
 import { db, schema } from "@/db";
 import type {
+  AdminCategoryDto,
   AdminListingDto,
   AdminListingRowDto,
+  AdminOverviewDto,
+  AttentionItem,
   CategoryDto,
   CategoryWithCountDto,
   HomeDto,
@@ -123,11 +126,6 @@ const inCategorySlug = (slug: string) =>
       .innerJoin(category, eq(category.id, listingCategory.categoryId))
       .where(and(eq(listingCategory.listingId, listing.id), eq(category.slug, slug))),
   );
-
-export async function listCategories(): Promise<CategoryDto[]> {
-  const rows = await db.select().from(category).orderBy(asc(category.position), asc(category.name));
-  return rows.map(toCategory);
-}
 
 const titleContains = (text: string) => ilike(listing.title, `%${text.replace(/[%_\\]/g, "\\$&")}%`);
 
@@ -408,4 +406,55 @@ export async function deleteListing(id: string): Promise<{ id: string; filesPend
   const { deleted } = await deleteObjects(keys);
   if (deleted.length) await db.delete(asset).where(inArray(asset.key, deleted));
   return { id, filesPendingCleanup: keys.length - deleted.length };
+}
+
+export async function listAdminCategories(): Promise<AdminCategoryDto[]> {
+  const listingCount = count(listingCategory.listingId);
+  const rows = await db
+    .select({ c: category, listingCount })
+    .from(category)
+    .leftJoin(listingCategory, eq(listingCategory.categoryId, category.id))
+    .groupBy(category.id)
+    .orderBy(asc(category.position), asc(category.name));
+  return rows.map((r) => ({ ...toCategory(r.c), listingCount: r.listingCount }));
+}
+
+export async function getAdminOverview(): Promise<AdminOverviewDto> {
+  const hasCover = exists(
+    db
+      .select({ one: sql`1` })
+      .from(asset)
+      .where(and(eq(asset.listingId, listing.id), eq(asset.role, "image"), eq(asset.status, "ready"))),
+  );
+  const hasLink = exists(db.select({ one: sql`1` }).from(listingLink).where(eq(listingLink.listingId, listing.id)));
+
+  const [statusRows, [{ categories }], attentionRows, recent] = await Promise.all([
+    db.select({ status: listing.status, total: count() }).from(listing).groupBy(listing.status),
+    db.select({ categories: count() }).from(category),
+    db
+      .select({ id: listing.id, title: listing.title, status: listing.status, description: listing.description, hasCover, hasLink })
+      .from(listing)
+      .where(ne(listing.status, "archived"))
+      .orderBy(desc(listing.updatedAt))
+      .limit(200),
+    listAdmin({ page: 1, limit: 6 }),
+  ]);
+
+  const counts = { all: 0, draft: 0, published: 0, archived: 0 };
+  for (const r of statusRows) {
+    counts[r.status] = r.total;
+    counts.all += r.total;
+  }
+
+  const attention: AttentionItem[] = [];
+  for (const r of attentionRows) {
+    const missing: AttentionItem["missing"] = [];
+    if (!r.hasCover) missing.push("cover");
+    if (!r.hasLink) missing.push("link");
+    if (!r.description.trim()) missing.push("description");
+    if (missing.length) attention.push({ id: r.id, title: r.title, status: r.status, missing });
+    if (attention.length === 8) break;
+  }
+
+  return { counts, categories, attention, recent: recent.items };
 }

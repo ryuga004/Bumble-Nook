@@ -62,4 +62,22 @@ export type UploadTicketDto = {
 
 export type UploadedAssetDto = MediaDto & { role: UploadRole };
 
+export type AdminCategoryDto = CategoryDto & { listingCount: number };
+
+export type ListingStatusCounts = Record<ListingStatus, number> & { all: number };
+
+export type AttentionItem = {
+  id: string;
+  title: string;
+  status: ListingStatus;
+  missing: ("cover" | "link" | "description")[];
+};
+
+export type AdminOverviewDto = {
+  counts: ListingStatusCounts;
+  categories: number;
+  attention: AttentionItem[];
+  recent: AdminListingRowDto[];
+};
+
 export type AdminMeDto = { id: string; name: string; email: string };

@@ -15,7 +15,7 @@ export function ListingStatusActions({ listing, disabled }: { listing: AdminList
   const locked = disabled || isChangingStatus;
 
   return (
-    <>
+    <div className="grid gap-2 [&>button]:h-10 [&>button]:w-full">
       {status === "published" ? (
         <Button type="button" variant="outline" disabled={locked} onClick={() => changeStatus(id, "draft")}>
           Unpublish
@@ -43,6 +43,6 @@ export function ListingStatusActions({ listing, disabled }: { listing: AdminList
         onOpenChange={setConfirming}
         onDeleted={() => router.replace("/admin/listings")}
       />
-    </>
+    </div>
   );
 }

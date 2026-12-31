@@ -12,6 +12,7 @@ export function CoverImage({
   className = "object-cover",
   eager = false,
   priority = false,
+  shimmer = true,
 }: {
   media: MediaDto | null;
   alt: string;
@@ -19,10 +20,11 @@ export function CoverImage({
   className?: string;
   eager?: boolean;
   priority?: boolean;
+  shimmer?: boolean;
 }) {
-  const [state, setState] = useState<"loading" | "ready" | "failed">("loading");
+  const [failed, setFailed] = useState(false);
 
-  if (!media || state === "failed") {
+  if (!media || failed) {
     return (
       <span
         className="flex size-full items-center justify-center bg-surface-container-low"
@@ -35,7 +37,7 @@ export function CoverImage({
 
   return (
     <>
-      {state === "loading" && <span className="skeleton absolute inset-0" aria-hidden="true" />}
+      {shimmer && <span className="skeleton absolute inset-0" aria-hidden="true" />}
       <Image
         src={media.url}
         alt={alt}
@@ -44,9 +46,8 @@ export function CoverImage({
         preload={priority}
         loading={eager || priority ? "eager" : "lazy"}
         fetchPriority={priority ? "high" : undefined}
-        onLoad={() => setState("ready")}
-        onError={() => setState("failed")}
-        className={`transition-opacity duration-200 ${state === "ready" ? "opacity-100" : "opacity-0"} ${className}`}
+        onError={() => setFailed(true)}
+        className={`animate-fade-in ${className}`}
       />
     </>
   );

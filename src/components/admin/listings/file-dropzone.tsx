@@ -39,13 +39,13 @@ export function FileDropzone({ label, hint, accept, multiple = false, disabled, 
       onDragLeave={() => setDragging(false)}
       onDrop={onDrop}
       className={cn(
-        "flex cursor-pointer flex-col items-center gap-1 rounded-lg border border-dashed p-6 text-center text-sm has-focus-visible:border-ring has-focus-visible:ring-3 has-focus-visible:ring-ring/50",
+        "flex cursor-pointer flex-col items-center gap-1.5 rounded-xl border-2 border-dashed bg-muted/30 p-8 text-center text-sm transition-colors hover:bg-muted/60 has-focus-visible:border-ring has-focus-visible:ring-3 has-focus-visible:ring-ring/50",
         dragging && "border-ring bg-muted",
         disabled && "cursor-not-allowed opacity-50",
       )}
     >
-      <UploadIcon aria-hidden className="size-5 text-muted-foreground" />
-      <span className="font-medium">{label}</span>
+      <UploadIcon aria-hidden className="size-7 text-muted-foreground" />
+      <span className="text-base font-medium">{label}</span>
       <span id={`${id}-hint`} className="text-xs text-muted-foreground">
         {hint}
       </span>

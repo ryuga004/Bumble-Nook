@@ -40,7 +40,7 @@ export function ImagesSection({ state, update, errors, upload, onRemove }: Image
       />
       <UploadList items={upload.items} onDismiss={upload.dismiss} />
       {state.images.length > 0 && (
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-4">
           {state.images.map((image, index) => (
             <li key={image.id} className="grid gap-2 rounded-lg border p-2">
               <div className="relative">
@@ -52,7 +52,7 @@ export function ImagesSection({ state, update, errors, upload, onRemove }: Image
                   unoptimized
                   className="aspect-square w-full rounded-md bg-muted object-contain"
                 />
-                {index === 0 && <Badge className="absolute top-1 left-1">Cover</Badge>}
+                {index === 0 && <Badge className="absolute top-2 left-2">Cover</Badge>}
               </div>
               <div className="flex flex-wrap justify-center gap-1">
                 <ReorderButton
@@ -80,7 +80,7 @@ export function ImagesSection({ state, update, errors, upload, onRemove }: Image
                 <Button
                   type="button"
                   variant="destructive"
-                  size="icon-sm"
+                  size="icon"
                   aria-label={`Remove image ${index + 1}`}
                   onClick={() => onRemove(image.id)}
                 >

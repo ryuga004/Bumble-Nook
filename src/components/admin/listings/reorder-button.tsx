@@ -6,7 +6,7 @@ export function ReorderButton(props: ComponentProps<typeof Button>) {
     <Button
       type="button"
       variant="outline"
-      size="icon-sm"
+      size="icon"
       focusableWhenDisabled
       className="data-disabled:cursor-default data-disabled:opacity-50"
       {...props}

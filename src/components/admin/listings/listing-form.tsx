@@ -1,6 +1,6 @@
 "use client";
 
-import { ExternalLinkIcon } from "lucide-react";
+import { ExternalLinkIcon, SaveIcon } from "lucide-react";
 import type { FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import type { AdminListingDto } from "@/lib/api-types";
@@ -12,6 +12,8 @@ import { ImagesSection } from "./images-section";
 import { LinksSection } from "./links-section";
 import { ListingHeader } from "./listing-header";
 import { ListingStatusActions } from "./listing-status-actions";
+import { PublishChecklist } from "./publish-checklist";
+import { StatusBadge } from "./status-badge";
 import { SingleFileSection } from "./single-file-section";
 import { useListingForm } from "./use-listing-form";
 
@@ -26,10 +28,13 @@ export function ListingForm({ listing }: { listing?: AdminListingDto }) {
   const sectionProps = { state, update, errors };
 
   return (
-    <div className="mx-auto grid max-w-3xl grid-cols-[minmax(0,1fr)] gap-4">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-6">
       <ListingHeader listing={listing} />
-      <form onSubmit={onSubmit} className="grid grid-cols-[minmax(0,1fr)] gap-4">
-        <div inert={isSaving} className="grid grid-cols-[minmax(0,1fr)] gap-4">
+      <form
+        onSubmit={onSubmit}
+        className="grid grid-cols-[minmax(0,1fr)] items-start gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem]"
+      >
+        <div inert={isSaving} className="grid grid-cols-[minmax(0,1fr)] gap-6">
           <BasicsSection {...sectionProps} />
           <AgeSection {...sectionProps} />
           <CategoriesSection {...sectionProps} />
@@ -82,18 +87,39 @@ export function ListingForm({ listing }: { listing?: AdminListingDto }) {
             )}
           />
         </div>
-        <div className="sticky bottom-0 z-10 -mx-4 flex flex-wrap items-center gap-2 border-t bg-background px-4 py-3 sm:mx-0 sm:px-0">
-          <Button type="submit" disabled={isSaving || media.isUploading}>
+        <aside className="grid gap-4 lg:sticky lg:top-6 lg:order-none">
+          <div className="grid gap-4 rounded-xl border bg-background p-5">
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="text-lg font-semibold">Publishing</h2>
+              {listing && <StatusBadge status={listing.status} />}
+            </div>
+            <PublishChecklist state={state} />
+            <Button type="submit" size="lg" className="hidden h-11 w-full text-[0.95rem] lg:inline-flex" disabled={isSaving || media.isUploading}>
+              <SaveIcon aria-hidden />
+              {isSaving ? "Saving…" : listing ? "Save changes" : "Create listing"}
+            </Button>
+            <p className="text-sm text-muted-foreground empty:hidden" aria-live="polite">
+              {media.isUploading
+                ? "Uploading files…"
+                : isDirty && listing
+                  ? "You have unsaved changes. Save before changing the status."
+                  : !listing
+                    ? "Create the listing first. It starts as a draft."
+                    : null}
+            </p>
+            {listing && (
+              <div className="grid gap-2 border-t pt-4">
+                <ListingStatusActions listing={listing} disabled={isSaving || isDirty || media.isUploading} />
+              </div>
+            )}
+          </div>
+        </aside>
+        <div className="sticky bottom-0 z-10 -mx-4 flex items-center gap-3 border-t bg-background/95 px-4 py-3 backdrop-blur sm:-mx-6 sm:px-6 lg:hidden">
+          <Button type="submit" size="lg" className="h-11 flex-1 text-[0.95rem]" disabled={isSaving || media.isUploading}>
+            <SaveIcon aria-hidden />
             {isSaving ? "Saving…" : listing ? "Save changes" : "Create listing"}
           </Button>
-          {listing && <ListingStatusActions listing={listing} disabled={isSaving || isDirty || media.isUploading} />}
-          <p className="w-full text-xs text-muted-foreground empty:hidden sm:ml-auto sm:w-auto" aria-live="polite">
-            {media.isUploading
-              ? "Uploading files…"
-              : isDirty && listing
-                ? "Unsaved changes. Save before changing status."
-                : null}
-          </p>
+          {isDirty && <span className="text-sm text-amber-700">Unsaved</span>}
         </div>
       </form>
     </div>
